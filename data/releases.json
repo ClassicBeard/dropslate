@@ -1,0 +1,1247 @@
+{
+  "meta": {
+    "schemaVersion": 1,
+    "updatedAt": "2026-12-09T11:41:22.096Z",
+    "sourceName": "DropSlate Official Feed"
+  },
+  "affiliateConfig": {
+    "ebayCampaignId": "",
+    "ebayCustomId": "dropslate",
+    "amazonUkTag": "",
+    "chaosCardsAffiliatePrefix": "",
+    "magicMadhouseAffiliatePrefix": ""
+  },
+  "sets": [
+    {
+      "id": "en-me07-flowing-fists",
+      "kind": "set",
+      "name": "Mega Evolution: Flowing Fists",
+      "code": "ME07",
+      "region": "EN",
+      "era": "Mega Evolution",
+      "releaseDate": "2027-02-06",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "cardCount": 195,
+      "highlight": "Headlined by Mega Lucario Z ex — first main English expansion launching on a Saturday.",
+      "notes": "Prerelease Build & Battle events begin 23 January 2027 across UK local game stores.",
+      "accentColor": "#3B82F6",
+      "relatedSetIds": [
+        "jp-m7-aura-seeker",
+        "cnt-m7f-aura-seeker"
+      ],
+      "relatedUkProductIds": [
+        "uk-flowing-fists-etb",
+        "uk-flowing-fists-pc-etb",
+        "uk-flowing-fists-bundle",
+        "uk-flowing-fists-box",
+        "uk-flowing-fists-prerelease"
+      ]
+    },
+    {
+      "id": "jp-m7a-mega-parade",
+      "kind": "set",
+      "name": "MEGA x MEGA Parade",
+      "nativeName": "MEGA×MEGAパレード",
+      "code": "M7a",
+      "region": "JP",
+      "era": "Mega Evolution",
+      "releaseDate": "2027-02-19",
+      "dateAccuracy": "confirmed",
+      "setType": "high-class",
+      "highlight": "Annual Japanese High Class special pack celebrating Mega Evolution Pokémon ex.",
+      "notes": "Guaranteed ex hit per pack with new Special Art Rares and Mirror Holos.",
+      "accentColor": "#F43F5E",
+      "relatedSetIds": [
+        "cnt-m7a-mega-parade"
+      ]
+    },
+    {
+      "id": "cnt-m7a-mega-parade",
+      "kind": "set",
+      "name": "MEGA x MEGA Parade (TW/HK)",
+      "nativeName": "MEGA×MEGA嘉年華",
+      "code": "M7aF",
+      "region": "CN-T",
+      "era": "Mega Evolution",
+      "releaseDate": "2027-03-05",
+      "dateAccuracy": "estimated",
+      "setType": "high-class",
+      "highlight": "Traditional Chinese High Class pack adapting Japan's MEGA x MEGA Parade.",
+      "accentColor": "#10B981",
+      "relatedSetIds": [
+        "jp-m7a-mega-parade"
+      ]
+    },
+    {
+      "id": "cns-gem-pack-8",
+      "kind": "set",
+      "name": "Gem Pack Vol. 8",
+      "nativeName": "宝石包 Vol.8",
+      "code": "CBB8C",
+      "region": "CN-S",
+      "era": "Scarlet & Violet",
+      "releaseDate": "2027-02-12",
+      "dateAccuracy": "estimated",
+      "setType": "special",
+      "highlight": "Next wave of Mainland China's fan-favourite foil-only Gem Pack series.",
+      "accentColor": "#F59E0B"
+    },
+    {
+      "id": "cns-cny-2027-collection",
+      "kind": "set",
+      "name": "Lunar New Year 2027 Special Set",
+      "nativeName": "2027新春限定礼盒",
+      "code": "CNY27",
+      "region": "CN-S",
+      "era": "Scarlet & Violet",
+      "releaseDate": "2027-01-22",
+      "dateAccuracy": "estimated",
+      "setType": "special",
+      "highlight": "Annual Simplified Chinese Lunar New Year commemorative box with exclusive promos.",
+      "accentColor": "#EF4444"
+    },
+    {
+      "id": "cnt-m7f-aura-seeker",
+      "kind": "set",
+      "name": "Aura Seeker",
+      "nativeName": "波導探求者",
+      "code": "M7F",
+      "region": "CN-T",
+      "era": "Mega Evolution",
+      "releaseDate": "2026-12-04",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "cardCount": 120,
+      "highlight": "Features Mega Lucario Z ex alongside the 10-Pack PLUS Bonus Box across Taiwan & Hong Kong.",
+      "accentColor": "#10B981",
+      "relatedSetIds": [
+        "jp-m7-aura-seeker",
+        "en-me07-flowing-fists"
+      ]
+    },
+    {
+      "id": "cns-radiant-pikachu-box",
+      "kind": "set",
+      "name": "Radiant Crystal Pikachu Special Box",
+      "nativeName": "璀璨晶耀皮卡丘专属礼盒",
+      "code": "CSVP26",
+      "region": "CN-S",
+      "era": "Scarlet & Violet",
+      "releaseDate": "2026-12-04",
+      "dateAccuracy": "confirmed",
+      "setType": "special",
+      "highlight": "Exclusive Stellar Tera Pikachu ex Special Illustration Rare bundled with multi-set booster packs.",
+      "accentColor": "#F59E0B"
+    },
+    {
+      "id": "jp-m7-aura-seeker",
+      "kind": "set",
+      "name": "Aura Seeker",
+      "nativeName": "波動探求者",
+      "code": "M7",
+      "region": "JP",
+      "era": "Mega Evolution",
+      "releaseDate": "2026-11-27",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "cardCount": 106,
+      "highlight": "Introduces Mega Lucario Z ex and Mega Z battle mechanics to the Japanese TCG.",
+      "accentColor": "#F43F5E",
+      "relatedSetIds": [
+        "en-me07-flowing-fists",
+        "cnt-m7f-aura-seeker"
+      ]
+    },
+    {
+      "id": "en-me06-delta-reign",
+      "kind": "set",
+      "name": "Mega Evolution: Delta Reign",
+      "code": "ME06",
+      "region": "EN",
+      "era": "Mega Evolution",
+      "releaseDate": "2026-11-06",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "cardCount": 212,
+      "highlight": "Showcases Mega Rayquaza ex and Mega Salamence ex with Emerald-accented Special Illustration Rares.",
+      "accentColor": "#10B981",
+      "relatedSetIds": [
+        "jp-m6-storm-emeralda",
+        "cnt-m6f-storm-emeralda"
+      ]
+    },
+    {
+      "id": "cns-csv10-black-white",
+      "kind": "set",
+      "name": "Black Bolt & White Flare",
+      "nativeName": "黑雷奔流 & 白焰迸涌",
+      "code": "CSV10.5C",
+      "region": "CN-S",
+      "era": "Scarlet & Violet",
+      "releaseDate": "2026-11-06",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "cardCount": 240,
+      "highlight": "Dual Unova-focused Mainland China expansion featuring alternate art N and Hilda cards.",
+      "accentColor": "#F59E0B",
+      "relatedSetIds": [
+        "en-sv105-black-white"
+      ]
+    },
+    {
+      "id": "cns-gem-pack-7",
+      "kind": "set",
+      "name": "Gem Pack Vol. 7",
+      "nativeName": "宝石包 Vol.7",
+      "code": "CBB7C",
+      "region": "CN-S",
+      "era": "Scarlet & Violet",
+      "releaseDate": "2026-11-06",
+      "dateAccuracy": "confirmed",
+      "setType": "special",
+      "highlight": "Seventh all-foil collector mini-box featuring Unova exclusives.",
+      "accentColor": "#F59E0B"
+    },
+    {
+      "id": "en-me30-celebration",
+      "kind": "set",
+      "name": "30th Celebration",
+      "code": "ME30",
+      "region": "EN",
+      "era": "Mega Evolution",
+      "releaseDate": "2026-09-16",
+      "dateAccuracy": "confirmed",
+      "setType": "special",
+      "cardCount": 130,
+      "highlight": "Global 30th anniversary special expansion with stamped classic reprints and new Mega promos.",
+      "accentColor": "#F59E0B",
+      "relatedSetIds": [
+        "jp-m6a-30th",
+        "cnt-m6af-30th",
+        "cns-30th-celebration"
+      ],
+      "relatedUkProductIds": [
+        "uk-30th-binder-collection",
+        "uk-30th-ex-tins"
+      ]
+    },
+    {
+      "id": "jp-m6a-30th",
+      "kind": "set",
+      "name": "30th Celebration",
+      "nativeName": "30thセレブレーション",
+      "code": "M6a",
+      "region": "JP",
+      "era": "Mega Evolution",
+      "releaseDate": "2026-09-16",
+      "dateAccuracy": "confirmed",
+      "setType": "special",
+      "cardCount": 110,
+      "highlight": "Synchronised Japanese 30th Anniversary special set with Pikachu & Starter retrospective art.",
+      "accentColor": "#F43F5E",
+      "relatedSetIds": [
+        "en-me30-celebration",
+        "cnt-m6af-30th",
+        "cns-30th-celebration"
+      ]
+    },
+    {
+      "id": "cns-30th-celebration",
+      "kind": "set",
+      "name": "30th Anniversary Celebration",
+      "nativeName": "宝可梦30周年纪念扩充包",
+      "code": "CS30C",
+      "region": "CN-S",
+      "era": "Scarlet & Violet",
+      "releaseDate": "2026-09-15",
+      "dateAccuracy": "confirmed",
+      "setType": "special",
+      "highlight": "Mainland China 30th anniversary celebration set featuring exclusive gold stamp foils.",
+      "accentColor": "#F59E0B",
+      "relatedSetIds": [
+        "en-me30-celebration",
+        "jp-m6a-30th"
+      ]
+    },
+    {
+      "id": "cnt-m6af-30th",
+      "kind": "set",
+      "name": "30th Celebration (TW/HK)",
+      "nativeName": "30週年慶典",
+      "code": "M6aF",
+      "region": "CN-T",
+      "era": "Mega Evolution",
+      "releaseDate": "2026-09-25",
+      "dateAccuracy": "confirmed",
+      "setType": "special",
+      "highlight": "Traditional Chinese 30th Anniversary release for Taiwan and Hong Kong.",
+      "accentColor": "#10B981",
+      "relatedSetIds": [
+        "en-me30-celebration",
+        "jp-m6a-30th"
+      ]
+    },
+    {
+      "id": "cns-gem-pack-6",
+      "kind": "set",
+      "name": "Gem Pack Vol. 6",
+      "nativeName": "宝石包 Vol.6",
+      "code": "CBB6C",
+      "region": "CN-S",
+      "era": "Scarlet & Violet",
+      "releaseDate": "2026-08-06",
+      "dateAccuracy": "confirmed",
+      "setType": "special",
+      "highlight": "Sixth Simplified Chinese Gem Pack with exclusive Chinese-original illustration rares.",
+      "accentColor": "#F59E0B"
+    },
+    {
+      "id": "cnt-m6f-storm-emeralda",
+      "kind": "set",
+      "name": "Storm Emeralda",
+      "nativeName": "翠嵐風暴",
+      "code": "M6F",
+      "region": "CN-T",
+      "era": "Mega Evolution",
+      "releaseDate": "2026-08-14",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "highlight": "Traditional Chinese edition of Storm Emeralda featuring Mega Rayquaza ex.",
+      "accentColor": "#10B981",
+      "relatedSetIds": [
+        "jp-m6-storm-emeralda",
+        "en-me06-delta-reign"
+      ]
+    },
+    {
+      "id": "jp-m6-storm-emeralda",
+      "kind": "set",
+      "name": "Storm Emeralda",
+      "nativeName": "ストームエメラルダ",
+      "code": "M6",
+      "region": "JP",
+      "era": "Mega Evolution",
+      "releaseDate": "2026-07-31",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "cardCount": 108,
+      "highlight": "Dragon & Sky-themed Japanese expansion starring Mega Rayquaza ex.",
+      "accentColor": "#10B981",
+      "relatedSetIds": [
+        "en-me06-delta-reign",
+        "cnt-m6f-storm-emeralda"
+      ]
+    },
+    {
+      "id": "en-me05-pitch-black",
+      "kind": "set",
+      "name": "Mega Evolution: Pitch Black",
+      "code": "ME05",
+      "region": "EN",
+      "era": "Mega Evolution",
+      "releaseDate": "2026-07-17",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "cardCount": 205,
+      "highlight": "Dark-type focused expansion featuring Mega Absol ex and Mega Tyranitar ex.",
+      "accentColor": "#6366F1",
+      "relatedSetIds": [
+        "jp-m5-abyss-eye",
+        "cnt-m5f-abyss-eye"
+      ]
+    },
+    {
+      "id": "cns-terastal-gathering",
+      "kind": "set",
+      "name": "Terastal Gathering",
+      "nativeName": "太晶盛聚",
+      "code": "CSV8C",
+      "region": "CN-S",
+      "era": "Scarlet & Violet",
+      "releaseDate": "2026-06-11",
+      "dateAccuracy": "confirmed",
+      "setType": "high-class",
+      "highlight": "Mainland China's high-class Eeveelution Terastal expansion.",
+      "accentColor": "#F59E0B"
+    },
+    {
+      "id": "cnt-m5f-abyss-eye",
+      "kind": "set",
+      "name": "Abyss Eye",
+      "nativeName": "深淵之眼",
+      "code": "M5F",
+      "region": "CN-T",
+      "era": "Mega Evolution",
+      "releaseDate": "2026-06-05",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "highlight": "Traditional Chinese edition of Japan's Abyss Eye booster pack.",
+      "accentColor": "#10B981",
+      "relatedSetIds": [
+        "jp-m5-abyss-eye",
+        "en-me05-pitch-black"
+      ]
+    },
+    {
+      "id": "en-me04-chaos-rising",
+      "kind": "set",
+      "name": "Mega Evolution: Chaos Rising",
+      "code": "ME04",
+      "region": "EN",
+      "era": "Mega Evolution",
+      "releaseDate": "2026-05-22",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "cardCount": 198,
+      "highlight": "Introduces Mega Greninja ex and swift Ninja-themed trainer synergies.",
+      "accentColor": "#2563EB",
+      "relatedSetIds": [
+        "jp-m4-ninja-spinner",
+        "cnt-m4f-ninja-spinner"
+      ]
+    },
+    {
+      "id": "jp-m5-abyss-eye",
+      "kind": "set",
+      "name": "Abyss Eye",
+      "nativeName": "アビスアイ",
+      "code": "M5",
+      "region": "JP",
+      "era": "Mega Evolution",
+      "releaseDate": "2026-05-22",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "cardCount": 102,
+      "highlight": "Deep-sea and shadow Mega Evolution expansion led by Mega Sableye ex.",
+      "accentColor": "#6366F1",
+      "relatedSetIds": [
+        "en-me05-pitch-black",
+        "cnt-m5f-abyss-eye"
+      ]
+    },
+    {
+      "id": "cns-gem-pack-5",
+      "kind": "set",
+      "name": "Gem Pack Vol. 5",
+      "nativeName": "宝石包 Vol.5",
+      "code": "CBB5C",
+      "region": "CN-S",
+      "era": "Scarlet & Violet",
+      "releaseDate": "2026-04-24",
+      "dateAccuracy": "confirmed",
+      "setType": "special",
+      "highlight": "Fifth volume of China's high-demand Gem Pack series.",
+      "accentColor": "#F59E0B"
+    },
+    {
+      "id": "en-me03-perfect-order",
+      "kind": "set",
+      "name": "Mega Evolution: Perfect Order",
+      "code": "ME03",
+      "region": "EN",
+      "era": "Mega Evolution",
+      "releaseDate": "2026-03-27",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "cardCount": 194,
+      "highlight": "Kalos-inspired Mega Evolution set spotlighting Zygarde & Mega Gallade ex.",
+      "accentColor": "#0EA5E9",
+      "relatedSetIds": [
+        "jp-m3-nihil-zero",
+        "cnt-m3f-nihil-zero"
+      ]
+    },
+    {
+      "id": "cnt-m4f-ninja-spinner",
+      "kind": "set",
+      "name": "Ninja Spinner",
+      "nativeName": "忍者旋風",
+      "code": "M4F",
+      "region": "CN-T",
+      "era": "Mega Evolution",
+      "releaseDate": "2026-03-27",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "highlight": "Traditional Chinese edition of Ninja Spinner featuring Mega Greninja ex.",
+      "accentColor": "#10B981",
+      "relatedSetIds": [
+        "jp-m4-ninja-spinner",
+        "en-me04-chaos-rising"
+      ]
+    },
+    {
+      "id": "jp-m4-ninja-spinner",
+      "kind": "set",
+      "name": "Ninja Spinner",
+      "nativeName": "ニンジャスピナー",
+      "code": "M4",
+      "region": "JP",
+      "era": "Mega Evolution",
+      "releaseDate": "2026-03-13",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "cardCount": 100,
+      "highlight": "High-speed Japanese set starring Mega Greninja ex.",
+      "accentColor": "#F43F5E",
+      "relatedSetIds": [
+        "en-me04-chaos-rising",
+        "cnt-m4f-ninja-spinner"
+      ]
+    },
+    {
+      "id": "cns-csv7-blade-awakening",
+      "kind": "set",
+      "name": "Blade Awakening",
+      "nativeName": "刃猛醒",
+      "code": "CSV7C",
+      "region": "CN-S",
+      "era": "Scarlet & Violet",
+      "releaseDate": "2026-02-20",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "highlight": "Major early-2026 Simplified Chinese expansion featuring Paradox & Ace Spec cards.",
+      "accentColor": "#F59E0B"
+    },
+    {
+      "id": "cns-gem-pack-4",
+      "kind": "set",
+      "name": "Gem Pack Vol. 4",
+      "nativeName": "宝石包 Vol.4",
+      "code": "CBB4C",
+      "region": "CN-S",
+      "era": "Scarlet & Violet",
+      "releaseDate": "2026-02-06",
+      "dateAccuracy": "confirmed",
+      "setType": "special",
+      "highlight": "Lunar New Year Year of the Fire Horse collector edition Gem Pack.",
+      "accentColor": "#EF4444"
+    },
+    {
+      "id": "cnt-m3f-nihil-zero",
+      "kind": "set",
+      "name": "Nihil Zero",
+      "nativeName": "虛無零界",
+      "code": "M3F",
+      "region": "CN-T",
+      "era": "Mega Evolution",
+      "releaseDate": "2026-02-06",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "highlight": "Traditional Chinese adaptation of Nihil Zero.",
+      "accentColor": "#10B981",
+      "relatedSetIds": [
+        "jp-m3-nihil-zero",
+        "en-me03-perfect-order"
+      ]
+    },
+    {
+      "id": "en-me25-ascended-heroes",
+      "kind": "set",
+      "name": "Mega Evolution: Ascended Heroes",
+      "code": "ME2.5",
+      "region": "EN",
+      "era": "Mega Evolution",
+      "releaseDate": "2026-01-30",
+      "dateAccuracy": "confirmed",
+      "setType": "special",
+      "cardCount": 165,
+      "highlight": "Special winter collector expansion packed with Mega Illustration Rares.",
+      "accentColor": "#8B5CF6"
+    },
+    {
+      "id": "jp-m3-nihil-zero",
+      "kind": "set",
+      "name": "Nihil Zero",
+      "nativeName": "ニヒルゼロ",
+      "code": "M3",
+      "region": "JP",
+      "era": "Mega Evolution",
+      "releaseDate": "2026-01-23",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "cardCount": 98,
+      "highlight": "First Japanese main booster pack of 2026 alongside Mega Gallade ex Special Card Set.",
+      "accentColor": "#F43F5E",
+      "relatedSetIds": [
+        "en-me03-perfect-order",
+        "cnt-m3f-nihil-zero"
+      ]
+    },
+    {
+      "id": "en-me02-phantasmal-flames",
+      "kind": "set",
+      "name": "Mega Evolution: Phantasmal Flames",
+      "code": "ME02",
+      "region": "EN",
+      "era": "Mega Evolution",
+      "releaseDate": "2025-11-14",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "cardCount": 196,
+      "highlight": "Fire & Ghost Mega showcase headlined by Mega Charizard X ex and Mega Gengar ex.",
+      "accentColor": "#F97316"
+    },
+    {
+      "id": "cns-151-gathering",
+      "kind": "set",
+      "name": "Collect 151: Gathering",
+      "nativeName": "收集啦151 聚",
+      "code": "151C-4",
+      "region": "CN-S",
+      "era": "Scarlet & Violet",
+      "releaseDate": "2025-10-17",
+      "dateAccuracy": "confirmed",
+      "setType": "special",
+      "highlight": "Final chapter of Mainland China's four-part Collect 151 series with exclusive Pikachu & Gengar ARs.",
+      "accentColor": "#F59E0B"
+    },
+    {
+      "id": "en-me01-mega-evolution",
+      "kind": "set",
+      "name": "Mega Evolution (Base Set)",
+      "code": "ME01",
+      "region": "EN",
+      "era": "Mega Evolution",
+      "releaseDate": "2025-10-10",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "cardCount": 188,
+      "highlight": "Launch of the Mega Evolution era in the UK & EMEA (following 26 Sep US launch).",
+      "notes": "UK/EMEA street date was 10 October 2025 due to regional shipping delay.",
+      "accentColor": "#3B82F6",
+      "relatedSetIds": [
+        "jp-m1-mega-brave",
+        "cnt-m1f-mega-brave"
+      ]
+    },
+    {
+      "id": "cnt-m1f-mega-brave",
+      "kind": "set",
+      "name": "Mega Brave & Mega Symphonia",
+      "nativeName": "超級勇氣 & 超級交響曲",
+      "code": "M1F",
+      "region": "CN-T",
+      "era": "Mega Evolution",
+      "releaseDate": "2025-08-15",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "highlight": "Traditional Chinese debut of the Mega Evolution block.",
+      "accentColor": "#10B981",
+      "relatedSetIds": [
+        "jp-m1-mega-brave",
+        "en-me01-mega-evolution"
+      ]
+    },
+    {
+      "id": "jp-m1-mega-brave",
+      "kind": "set",
+      "name": "Mega Brave & Mega Symphonia",
+      "nativeName": "メガブレイブ & メガシンフォニア",
+      "code": "M1L/M1S",
+      "region": "JP",
+      "era": "Mega Evolution",
+      "releaseDate": "2025-08-01",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "cardCount": 160,
+      "highlight": "Dual Japanese launch sets kicking off the Mega Evolution TCG era with Mega Lucario & Mega Gardevoir.",
+      "accentColor": "#F43F5E",
+      "relatedSetIds": [
+        "en-me01-mega-evolution",
+        "cnt-m1f-mega-brave"
+      ]
+    },
+    {
+      "id": "en-sv105-black-white",
+      "kind": "set",
+      "name": "Black Bolt & White Flare",
+      "code": "SV10.5",
+      "region": "EN",
+      "era": "Scarlet & Violet",
+      "releaseDate": "2025-07-18",
+      "dateAccuracy": "confirmed",
+      "setType": "special",
+      "cardCount": 172,
+      "highlight": "Scarlet & Violet era finale celebrating every Unova Pokémon with dual-pack artwork.",
+      "accentColor": "#64748B",
+      "relatedSetIds": [
+        "cns-csv10-black-white"
+      ]
+    },
+    {
+      "id": "en-sv10-destined-rivals",
+      "kind": "set",
+      "name": "Destined Rivals",
+      "code": "SV10",
+      "region": "EN",
+      "era": "Scarlet & Violet",
+      "releaseDate": "2025-05-30",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "cardCount": 244,
+      "highlight": "Team Rocket's return alongside Cynthia's Garchomp ex and Ethan's Ho-Oh ex.",
+      "accentColor": "#EF4444"
+    },
+    {
+      "id": "en-sv09-journey-together",
+      "kind": "set",
+      "name": "Journey Together",
+      "code": "SV09",
+      "region": "EN",
+      "era": "Scarlet & Violet",
+      "releaseDate": "2025-03-28",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "cardCount": 190,
+      "highlight": "Reintroduces Trainer's Pokémon featuring N's Zoroark ex, Lillie's Clefairy ex, and Iono's Bellibolt ex.",
+      "accentColor": "#3B82F6"
+    },
+    {
+      "id": "en-sv85-prismatic-evolutions",
+      "kind": "set",
+      "name": "Prismatic Evolutions",
+      "code": "SV8.5",
+      "region": "EN",
+      "era": "Scarlet & Violet",
+      "releaseDate": "2025-01-17",
+      "dateAccuracy": "confirmed",
+      "setType": "special",
+      "cardCount": 180,
+      "highlight": "All-star Stellar Tera Eeveelutions special expansion with Master Ball reverse holos.",
+      "accentColor": "#A855F7",
+      "relatedSetIds": [
+        "jp-sv8a-terastal-festival",
+        "cnt-sv8af-terastal-festival"
+      ]
+    },
+    {
+      "id": "cns-151-journey",
+      "kind": "set",
+      "name": "Collect 151: Journey",
+      "nativeName": "收集啦151 旅",
+      "code": "151C-1",
+      "region": "CN-S",
+      "era": "Scarlet & Violet",
+      "releaseDate": "2025-01-17",
+      "dateAccuracy": "confirmed",
+      "setType": "special",
+      "highlight": "First wave of Simplified China's mega-hit 151 series with exclusive Captain Pikachu AR.",
+      "accentColor": "#F59E0B"
+    },
+    {
+      "id": "cnt-sv8af-terastal-festival",
+      "kind": "set",
+      "name": "Terastal Festival ex (TW/HK)",
+      "nativeName": "太晶慶典ex",
+      "code": "SV8aF",
+      "region": "CN-T",
+      "era": "Scarlet & Violet",
+      "releaseDate": "2024-12-20",
+      "dateAccuracy": "confirmed",
+      "setType": "high-class",
+      "highlight": "Traditional Chinese edition of the Eeveelution High Class pack.",
+      "accentColor": "#10B981",
+      "relatedSetIds": [
+        "jp-sv8a-terastal-festival",
+        "en-sv85-prismatic-evolutions"
+      ]
+    },
+    {
+      "id": "jp-sv8a-terastal-festival",
+      "kind": "set",
+      "name": "Terastal Festival ex",
+      "nativeName": "テラスタルフェスex",
+      "code": "SV8a",
+      "region": "JP",
+      "era": "Scarlet & Violet",
+      "releaseDate": "2024-12-06",
+      "dateAccuracy": "confirmed",
+      "setType": "high-class",
+      "cardCount": 187,
+      "highlight": "Iconic 2024 Japanese High Class pack featuring Umbreon ex SAR and God Packs.",
+      "accentColor": "#A855F7",
+      "relatedSetIds": [
+        "en-sv85-prismatic-evolutions",
+        "cnt-sv8af-terastal-festival"
+      ]
+    },
+    {
+      "id": "en-sv08-surging-sparks",
+      "kind": "set",
+      "name": "Surging Sparks",
+      "code": "SV08",
+      "region": "EN",
+      "era": "Scarlet & Violet",
+      "releaseDate": "2024-11-08",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "cardCount": 252,
+      "highlight": "Starring Stellar Tera Pikachu ex SIR and Latias ex SIR.",
+      "accentColor": "#EAB308"
+    },
+    {
+      "id": "en-sv07-stellar-crown",
+      "kind": "set",
+      "name": "Stellar Crown",
+      "code": "SV07",
+      "region": "EN",
+      "era": "Scarlet & Violet",
+      "releaseDate": "2024-09-13",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "cardCount": 175,
+      "highlight": "Introduces Stellar Tera Pokémon ex with Terapagos ex, Squirtle IR, and Bulbasaur IR.",
+      "accentColor": "#06B6D4"
+    },
+    {
+      "id": "en-sv06-twilight-masquerade",
+      "kind": "set",
+      "name": "Twilight Masquerade",
+      "code": "SV06",
+      "region": "EN",
+      "era": "Scarlet & Violet",
+      "releaseDate": "2024-05-24",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "cardCount": 226,
+      "highlight": "Home of the iconic Greninja ex SIR and Kitakami's Ogerpon masks.",
+      "accentColor": "#EC4899"
+    },
+    {
+      "id": "en-sv45-paldean-fates",
+      "kind": "set",
+      "name": "Paldean Fates",
+      "code": "SV4.5",
+      "region": "EN",
+      "era": "Scarlet & Violet",
+      "releaseDate": "2024-01-26",
+      "dateAccuracy": "confirmed",
+      "setType": "special",
+      "cardCount": 245,
+      "highlight": "Shiny Vault celebration featuring Shiny Mew ex ('Bubble Mew') and Shiny Charizard ex.",
+      "accentColor": "#EC4899"
+    },
+    {
+      "id": "en-sv35-151",
+      "kind": "set",
+      "name": "Scarlet & Violet—151",
+      "code": "MEW",
+      "region": "EN",
+      "era": "Scarlet & Violet",
+      "releaseDate": "2023-09-22",
+      "dateAccuracy": "confirmed",
+      "setType": "special",
+      "cardCount": 207,
+      "highlight": "Beloved Kanto Pokedex tribute with Charizard ex, Blastoise ex, and Venusaur ex SIRs.",
+      "accentColor": "#EF4444",
+      "relatedSetIds": [
+        "jp-sv2a-151",
+        "cnt-sv2af-151"
+      ]
+    },
+    {
+      "id": "cnt-sv2af-151",
+      "kind": "set",
+      "name": "Pokémon Card 151 (TW/HK)",
+      "nativeName": "寶可夢卡牌151",
+      "code": "SV2aF",
+      "region": "CN-T",
+      "era": "Scarlet & Violet",
+      "releaseDate": "2023-06-30",
+      "dateAccuracy": "confirmed",
+      "setType": "special",
+      "cardCount": 210,
+      "highlight": "Traditional Chinese 151 expansion with Poké Ball and Master Ball reverse holos.",
+      "accentColor": "#10B981",
+      "relatedSetIds": [
+        "jp-sv2a-151",
+        "en-sv35-151"
+      ]
+    },
+    {
+      "id": "jp-sv2a-151",
+      "kind": "set",
+      "name": "Pokémon Card 151",
+      "nativeName": "ポケモンカード151",
+      "code": "SV2a",
+      "region": "JP",
+      "era": "Scarlet & Violet",
+      "releaseDate": "2023-06-16",
+      "dateAccuracy": "confirmed",
+      "setType": "special",
+      "cardCount": 210,
+      "highlight": "First set to introduce Master Ball reverse holos across all original 151 Kanto Pokémon.",
+      "accentColor": "#F43F5E",
+      "relatedSetIds": [
+        "en-sv35-151",
+        "cnt-sv2af-151"
+      ]
+    },
+    {
+      "id": "en-sv01-base",
+      "kind": "set",
+      "name": "Scarlet & Violet Base Set",
+      "code": "SVI",
+      "region": "EN",
+      "era": "Scarlet & Violet",
+      "releaseDate": "2023-03-31",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "cardCount": 258,
+      "highlight": "Launched silver-bordered English cards, Illustration Rares, and Paldea starters.",
+      "accentColor": "#DC2626"
+    },
+    {
+      "id": "en-swsh125-crown-zenith",
+      "kind": "set",
+      "name": "Crown Zenith",
+      "code": "CRZ",
+      "region": "EN",
+      "era": "Sword & Shield",
+      "releaseDate": "2023-01-20",
+      "dateAccuracy": "confirmed",
+      "setType": "special",
+      "cardCount": 230,
+      "highlight": "Grand finale of Sword & Shield featuring the 70-card Galarian Gallery.",
+      "accentColor": "#F59E0B",
+      "relatedSetIds": [
+        "jp-s12a-vstar-universe",
+        "cnt-s12af-vstar-universe"
+      ]
+    },
+    {
+      "id": "cnt-s12af-vstar-universe",
+      "kind": "set",
+      "name": "VSTAR Universe (TW/HK)",
+      "nativeName": "天地萬物VSTAR",
+      "code": "S12aF",
+      "region": "CN-T",
+      "era": "Sword & Shield",
+      "releaseDate": "2022-12-16",
+      "dateAccuracy": "confirmed",
+      "setType": "high-class",
+      "highlight": "Traditional Chinese edition of the acclaimed VSTAR Universe High Class pack.",
+      "accentColor": "#10B981",
+      "relatedSetIds": [
+        "jp-s12a-vstar-universe",
+        "en-swsh125-crown-zenith"
+      ]
+    },
+    {
+      "id": "jp-s12a-vstar-universe",
+      "kind": "set",
+      "name": "VSTAR Universe",
+      "nativeName": "VSTARユニバース",
+      "code": "S12a",
+      "region": "JP",
+      "era": "Sword & Shield",
+      "releaseDate": "2022-12-02",
+      "dateAccuracy": "confirmed",
+      "setType": "high-class",
+      "cardCount": 262,
+      "highlight": "Legendary Sword & Shield High Class pack introducing SAR cards and 9-card God Packs.",
+      "accentColor": "#F59E0B",
+      "relatedSetIds": [
+        "en-swsh125-crown-zenith",
+        "cnt-s12af-vstar-universe"
+      ]
+    },
+    {
+      "id": "cns-cs4-nine-colours",
+      "kind": "set",
+      "name": "Nine Colours Gathering",
+      "nativeName": "九彩汇聚",
+      "code": "CS4",
+      "region": "CN-S",
+      "era": "Sword & Shield",
+      "releaseDate": "2024-03-01",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "highlight": "Simplified Chinese Eeveelution VMAX alternate art showcase (Friend & Origin volumes).",
+      "accentColor": "#F59E0B",
+      "relatedSetIds": [
+        "en-swsh07-evolving-skies",
+        "jp-s6a-eevee-heroes"
+      ]
+    },
+    {
+      "id": "en-swsh07-evolving-skies",
+      "kind": "set",
+      "name": "Evolving Skies",
+      "code": "EVS",
+      "region": "EN",
+      "era": "Sword & Shield",
+      "releaseDate": "2021-08-27",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "cardCount": 237,
+      "highlight": "Modern grail expansion starring Umbreon VMAX ('Moonbreon') and Rayquaza VMAX Alt Art.",
+      "accentColor": "#0284C7",
+      "relatedSetIds": [
+        "jp-s6a-eevee-heroes",
+        "cns-cs4-nine-colours"
+      ]
+    },
+    {
+      "id": "jp-s6a-eevee-heroes",
+      "kind": "set",
+      "name": "Eevee Heroes",
+      "nativeName": "イーブイヒーローズ",
+      "code": "S6a",
+      "region": "JP",
+      "era": "Sword & Shield",
+      "releaseDate": "2021-05-28",
+      "dateAccuracy": "confirmed",
+      "setType": "subset",
+      "cardCount": 101,
+      "highlight": "All-Eeveelution Japanese enhanced expansion — one of the most sought-after modern boxes.",
+      "accentColor": "#F43F5E",
+      "relatedSetIds": [
+        "en-swsh07-evolving-skies",
+        "cns-cs4-nine-colours"
+      ]
+    },
+    {
+      "id": "en-sm12-cosmic-eclipse",
+      "kind": "set",
+      "name": "Cosmic Eclipse",
+      "code": "CEC",
+      "region": "EN",
+      "era": "Sun & Moon",
+      "releaseDate": "2019-11-01",
+      "dateAccuracy": "confirmed",
+      "setType": "main",
+      "cardCount": 272,
+      "highlight": "Sun & Moon finale featuring Tag Team GX alt arts and the original Character Rare subset.",
+      "accentColor": "#7C3AED",
+      "relatedSetIds": [
+        "jp-sm12a-tag-all-stars"
+      ]
+    },
+    {
+      "id": "jp-sm12a-tag-all-stars",
+      "kind": "set",
+      "name": "Tag Team GX All Stars",
+      "nativeName": "タッグオールスターズ",
+      "code": "SM12a",
+      "region": "JP",
+      "era": "Sun & Moon",
+      "releaseDate": "2019-10-04",
+      "dateAccuracy": "confirmed",
+      "setType": "high-class",
+      "cardCount": 226,
+      "highlight": "Classic Japanese High Class pack with gold Tag Team cards and exclusive Sightseer SR.",
+      "accentColor": "#7C3AED",
+      "relatedSetIds": [
+        "en-sm12-cosmic-eclipse"
+      ]
+    }
+  ],
+  "ukProducts": [
+    {
+      "id": "uk-30th-binder-collection",
+      "kind": "uk-product",
+      "name": "30th Celebration Binder Collection",
+      "category": "collection",
+      "setCode": "ME30",
+      "relatedSetId": "en-me30-celebration",
+      "releaseDate": "2026-12-04",
+      "dateAccuracy": "confirmed",
+      "rrpGbp": 37.99,
+      "contents": [
+        "9-pocket 30th Celebration collector's binder",
+        "5 × 30th Celebration booster packs",
+        "Collector's checklist"
+      ],
+      "retailerNote": "Asmodee UK Wide Release — LGS, Smyths, GAME & Online",
+      "accentColor": "#F59E0B"
+    },
+    {
+      "id": "uk-30th-ex-tins",
+      "kind": "uk-product",
+      "name": "30th Celebration ex Tins (Sylveon ex & Greninja ex)",
+      "category": "tin",
+      "setCode": "ME30",
+      "relatedSetId": "en-me30-celebration",
+      "releaseDate": "2026-12-04",
+      "dateAccuracy": "confirmed",
+      "rrpGbp": 24.99,
+      "contents": [
+        "1 foil promo card (Sylveon ex or Greninja ex)",
+        "4 × 30th Celebration booster packs",
+        "Embossed collector's tin + TCG Live code"
+      ],
+      "retailerNote": "Asmodee UK Wide Release",
+      "accentColor": "#EC4899"
+    },
+    {
+      "id": "uk-mega-greninja-league-deck",
+      "kind": "uk-product",
+      "name": "Mega Greninja ex League Battle Deck",
+      "category": "deck",
+      "setCode": "ME04",
+      "relatedSetId": "en-me04-chaos-rising",
+      "releaseDate": "2026-12-11",
+      "dateAccuracy": "confirmed",
+      "rrpGbp": 29.99,
+      "contents": [
+        "Ready-to-play 60-card tournament deck",
+        "3 foil Mega Greninja ex cards",
+        "Deck box, damage-counter dice & condition markers"
+      ],
+      "retailerNote": "Asmodee UK Wide Release",
+      "accentColor": "#2563EB"
+    },
+    {
+      "id": "uk-valentines-box-2027",
+      "kind": "uk-product",
+      "name": "Pokémon Valentine's Box 2027",
+      "category": "collection",
+      "releaseDate": "2027-01-15",
+      "dateAccuracy": "confirmed",
+      "rrpGbp": 14.99,
+      "contents": [
+        "10 × 3-card Collect & Share mini packs",
+        "Themed sticker sheet & giftable mailbox box"
+      ],
+      "retailerNote": "UK High Street & Hobby Retailers",
+      "accentColor": "#F43F5E"
+    },
+    {
+      "id": "uk-flowing-fists-prerelease",
+      "kind": "uk-product",
+      "name": "Flowing Fists Build & Battle Prerelease Box",
+      "category": "prerelease",
+      "setCode": "ME07",
+      "relatedSetId": "en-me07-flowing-fists",
+      "releaseDate": "2027-01-23",
+      "dateAccuracy": "confirmed",
+      "rrpGbp": 21.99,
+      "contents": [
+        "40-card ready-to-play prerelease deck",
+        "1 of 4 stamped foil prerelease promos",
+        "4 × Flowing Fists booster packs"
+      ],
+      "retailerNote": "Play! Pokémon UK Local Game Stores Only (23–31 Jan)",
+      "accentColor": "#3B82F6"
+    },
+    {
+      "id": "uk-pokemon-day-2027-collection",
+      "kind": "uk-product",
+      "name": "Pokémon Day 2027 Collection",
+      "category": "collection",
+      "releaseDate": "2027-01-29",
+      "dateAccuracy": "confirmed",
+      "rrpGbp": 16.99,
+      "contents": [
+        "1 Pokémon Day 2027 stamped Pikachu foil promo",
+        "1 metallic anniversary coin",
+        "3 Pokémon TCG booster packs"
+      ],
+      "retailerNote": "UK Hobby Stores & Major Retailers",
+      "accentColor": "#EAB308"
+    },
+    {
+      "id": "uk-wonderful-waters-mini-tins",
+      "kind": "uk-product",
+      "name": "Wonderful Waters Mini Tins (5 Art Styles)",
+      "category": "tin",
+      "releaseDate": "2027-01-29",
+      "dateAccuracy": "estimated",
+      "rrpGbp": 9.99,
+      "contents": [
+        "2 Pokémon TCG booster packs",
+        "1 sticker sheet & matching art card"
+      ],
+      "retailerNote": "Asmodee UK Wide Release",
+      "accentColor": "#06B6D4"
+    },
+    {
+      "id": "uk-flowing-fists-etb",
+      "kind": "uk-product",
+      "name": "Flowing Fists Elite Trainer Box",
+      "category": "etb",
+      "setCode": "ME07",
+      "relatedSetId": "en-me07-flowing-fists",
+      "releaseDate": "2027-02-06",
+      "dateAccuracy": "confirmed",
+      "rrpGbp": 49.99,
+      "contents": [
+        "9 × Mega Evolution: Flowing Fists booster packs",
+        "1 full-art foil promo card",
+        "65 card sleeves, 45 Energy cards, dice & player's guide"
+      ],
+      "retailerNote": "Saturday UK Launch — Asmodee UK Standard RRP",
+      "accentColor": "#3B82F6"
+    },
+    {
+      "id": "uk-flowing-fists-pc-etb",
+      "kind": "uk-product",
+      "name": "Flowing Fists Pokémon Center UK ETB",
+      "category": "pc-exclusive",
+      "setCode": "ME07",
+      "relatedSetId": "en-me07-flowing-fists",
+      "releaseDate": "2027-02-06",
+      "dateAccuracy": "confirmed",
+      "rrpGbp": 56.99,
+      "contents": [
+        "11 × Mega Evolution: Flowing Fists booster packs",
+        "2 full-art foil promos (1 with Pokémon Center stamp)",
+        "65 card sleeves, deck box, dice & collector's box"
+      ],
+      "retailerNote": "Pokémon Center UK Exclusive (pokemoncenter.com/en-gb)",
+      "accentColor": "#8B5CF6"
+    },
+    {
+      "id": "uk-flowing-fists-bundle",
+      "kind": "uk-product",
+      "name": "Flowing Fists Booster Bundle",
+      "category": "booster-bundle",
+      "setCode": "ME07",
+      "relatedSetId": "en-me07-flowing-fists",
+      "releaseDate": "2027-02-06",
+      "dateAccuracy": "confirmed",
+      "rrpGbp": 24.99,
+      "contents": [
+        "6 × Mega Evolution: Flowing Fists booster packs"
+      ],
+      "retailerNote": "Saturday UK Launch — Best value pack-only box",
+      "accentColor": "#2563EB"
+    },
+    {
+      "id": "uk-flowing-fists-box",
+      "kind": "uk-product",
+      "name": "Flowing Fists Booster Display Box (36 Packs)",
+      "category": "booster-box",
+      "setCode": "ME07",
+      "relatedSetId": "en-me07-flowing-fists",
+      "releaseDate": "2027-02-06",
+      "dateAccuracy": "confirmed",
+      "rrpGbp": 154.44,
+      "contents": [
+        "36 × Mega Evolution: Flowing Fists booster packs (£4.29/pack RRP)"
+      ],
+      "retailerNote": "UK Local Game Stores & Online TCG Specialists",
+      "accentColor": "#1D4ED8"
+    },
+    {
+      "id": "uk-mega-rayquaza-ptc",
+      "kind": "uk-product",
+      "name": "Mega Rayquaza ex Premium Tournament Collection",
+      "category": "collection",
+      "setCode": "ME06",
+      "relatedSetId": "en-me06-delta-reign",
+      "releaseDate": "2027-02-12",
+      "dateAccuracy": "confirmed",
+      "rrpGbp": 39.99,
+      "contents": [
+        "1 full-art foil Mega Rayquaza ex promo + 3 foil Trainer cards",
+        "65 card sleeves, sturdy deck box & metallic coin",
+        "7 Pokémon TCG booster packs"
+      ],
+      "retailerNote": "Asmodee UK Wide Release",
+      "accentColor": "#10B981"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+name: Sync Google Sheet to Releases Feed
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Runs daily at 07:00 UTC (07:00 GMT / 08:00 BST)
+    - cron: '0 7 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  sync-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Sync Google Sheet CSVs into data/releases.json
+        env:
+          SETS_CSV_URL: ${{ vars.SETS_CSV_URL || 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQYolEBKST5KZIMELTnCmplLJm2LtOU3ZmDMlrm5X8cpawrolaKq7M8hHudhkhbiZqCLCoPopukyPZf/pub?gid=1347360358&single=true&output=csv' }}
+          UK_PRODUCTS_CSV_URL: ${{ vars.UK_PRODUCTS_CSV_URL || 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQYolEBKST5KZIMELTnCmplLJm2LtOU3ZmDMlrm5X8cpawrolaKq7M8hHudhkhbiZqCLCoPopukyPZf/pub?gid=2109626553&single=true&output=csv' }}
+        run: |
+          node scripts/sync-sheet-to-feed.mjs --sets "$SETS_CSV_URL" --uk "$UK_PRODUCTS_CSV_URL"
+
+      - name: Commit updated feed if changed
+        run: |
+          if git diff --quiet data/releases.json; then
+            echo "No release changes detected."
+            exit 0
+          fi
+          git config user.name "DropSlate Feed Bot"
+          git config user.email "bot@dropslate.app"
+          git add data/releases.json
+          git commit -m "chore(data): sync releases.json from Google Sheet"
+          git push

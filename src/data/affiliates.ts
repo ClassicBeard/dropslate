@@ -25,7 +25,7 @@ export interface RetailerLink {
 export const DEFAULT_AFFILIATE_CONFIG: AffiliateConfig = {
   ebayCampaignId: '', // Add your eBay Partner Network campid here (or in releases.json)
   ebayCustomId: 'dropslate',
-  amazonUkTag: '', // Add your Amazon Associates UK tag here (e.g. dropslate-21)
+  amazonUkTag: 'dropslate-21', // Amazon Associates UK tag
   chaosCardsAffiliatePrefix: '', // Optional Awin deep-link prefix
   magicMadhouseAffiliatePrefix: '', // Optional Awin deep-link prefix
 };

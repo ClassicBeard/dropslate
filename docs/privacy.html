@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <title>Privacy Policy — DropSlate</title>
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0e14;
+      --surface: #141923;
+      --border: #232b3a;
+      --text: #f8fafc;
+      --secondary: #cbd5e1;
+      --muted: #8b98ab;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    .wrap {
+      width: min(760px, 100% - 2rem);
+      margin: 2.5rem auto 4rem;
+    }
+
+    .back {
+      display: inline-block;
+      margin-bottom: 1.5rem;
+      color: #60a5fa;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 2rem;
+    }
+
+    h1 {
+      margin: 0 0 0.35rem;
+      font-size: 1.9rem;
+      letter-spacing: -0.02em;
+    }
+
+    .updated {
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-bottom: 1.75rem;
+    }
+
+    h2 {
+      margin: 1.75rem 0 0.5rem;
+      font-size: 1.12rem;
+    }
+
+    p, li {
+      color: var(--secondary);
+      font-size: 0.95rem;
+    }
+
+    ul {
+      padding-left: 1.25rem;
+    }
+
+    a { color: #60a5fa; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <a class="back" href="./">&larr; Back to DropSlate</a>
+    <article class="card">
+      <h1>Privacy Policy</h1>
+      <div class="updated">Last updated: 9 December 2026</div>
+
+      <p>
+        DropSlate ("we", "our", or "the app") is a trading card game release calendar designed to
+        work cleanly without user accounts, tracking profiles, or intrusive data collection.
+      </p>
+
+      <h2>1. Data We Do Not Collect</h2>
+      <ul>
+        <li>DropSlate does <strong>not</strong> require registration, login, or an email address.</li>
+        <li>We do <strong>not</strong> collect, store, or sell your personal contact details, location, or browsing history.</li>
+        <li>We do <strong>not</strong> run third-party behavioural advertising SDKs.</li>
+      </ul>
+
+      <h2>2. On-Device Storage &amp; Permissions</h2>
+      <ul>
+        <li>
+          <strong>Local Preferences &amp; Watchlist:</strong> Your theme choice, default region
+          filter, bookmarked releases, and cached release feed are stored strictly on your device
+          via local storage.
+        </li>
+        <li>
+          <strong>Notifications (Optional):</strong> If you enable release reminders, DropSlate
+          schedules local notifications directly on your Android device. No push token or personal
+          data is sent to external servers.
+        </li>
+        <li>
+          <strong>Calendar Export (Optional):</strong> If you choose to export a release date to
+          your phone calendar, DropSlate opens your device's calendar sheet with the event details
+          pre-filled. We do not read or upload your existing calendar events.
+        </li>
+      </ul>
+
+      <h2>3. Live Release Data Sync</h2>
+      <p>
+        When opened or refreshed, DropSlate fetches a read-only public JSON file containing card
+        set release dates and UK product listings hosted via GitHub. Standard server request
+        metadata (such as IP address) is handled by GitHub under their privacy policy.
+      </p>
+
+      <h2>4. In-App Purchases (DropSlate Pro)</h2>
+      <p>
+        The optional one-time DropSlate Pro unlock is processed securely through Google Play
+        Billing (and RevenueCat for anonymous purchase entitlement verification). We never have
+        access to your payment card or billing details.
+      </p>
+
+      <h2>5. Outbound Retailer &amp; Affiliate Links</h2>
+      <p>
+        DropSlate includes outbound links to third-party UK retailers and marketplaces (including
+        eBay UK, Amazon UK, Chaos Cards, Magic Madhouse, and Pokémon Center UK). Some outbound
+        links may contain affiliate tracking parameters that earn a small commission at no extra
+        cost to you. Clicking an external link opens that retailer's website in your browser under
+        their own privacy policy.
+      </p>
+
+      <h2>6. Children's Privacy</h2>
+      <p>
+        DropSlate is a general-audience collector reference tool and does not knowingly collect
+        personal information from children.
+      </p>
+
+      <h2>7. Contact</h2>
+      <p>
+        If you have questions about this Privacy Policy or DropSlate, please open an issue at
+        <a href="https://github.com/ClassicBeard/dropslate/issues" target="_blank" rel="noopener noreferrer">
+          github.com/ClassicBeard/dropslate/issues
+        </a>.
+      </p>
+    </article>
+  </main>
+</body>
+</html>

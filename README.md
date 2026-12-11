@@ -1,4 +1,4 @@
-# DropSlate — Pokémon TCG Release Calendar (Android & Web)
+# Drop Slate — UK Pokémon & TCG News, Release Calendar & UK Drops (Android & Web)
 
 A clean, collector-focused mobile & web app built with **React Native + Expo Router (TypeScript)** targeting **Android (Google Play)** and **Web**. Tracks past and upcoming Pokémon TCG card sets across **English (EN)**, **Japanese (JP)**, **Simplified Chinese (CN-S)**, and **Traditional Chinese (CN-T)**, plus **UK sealed product drops** with GBP (`£`) RRP.
 
@@ -7,7 +7,8 @@ A clean, collector-focused mobile & web app built with **React Native + Expo Rou
 - **UK Drops:** Dedicated UK sealed product feed (ETBs, Pokémon Center UK Exclusives, Booster Bundles, Booster Boxes, Tins, Collections, Decks, Prerelease boxes) with `DD/MM/YYYY` dates and `£` RRP.
 - **Set Archive:** Searchable historical library filterable by Region and Era (`Mega Evolution`, `Scarlet & Violet`, `Sword & Shield`, `Sun & Moon`) with set code search.
 - **UK & Import Retailer Affiliate Links:** Built-in retailer section on every set & UK product screen (`eBay UK`, `Chaos Cards`, `Magic Madhouse`, `Amazon UK`, `Pokémon Center UK`, plus an optional Featured Shop slot) driven by remote `affiliateConfig` so affiliate tags update live.
-- **One-Time Pro Unlock (£1.99):** Core release tracking + Release Day alerts stay free forever. Pro unlocks **Early Drop Alerts** (1 Day & 1 Week before), **1-Tap Phone / Google Calendar Export**, and **4 Collector Accent Themes**. Includes a Preview Sandbox toggle in Settings for testing in Expo Go & Web.
+- **Live UK TCG News Feed:** Automated RSS/Atom aggregation (`.github/workflows/sync-news.yml` every 6 hours) delivering UK drops, Pokémon Center UK updates, and EN/JP/CN set reveals cleanly inside the app.
+- **One-Time Pro Supporter Unlock (£2.99):** Core UK TCG news, release tracking, and Release Day alerts stay free forever. Pro unlocks **Ad-Free Forever**, **Early Drop Alerts** (1 Day & 1 Week before), **1-Tap Phone / Google Calendar Export**, and **4 Collector Accent Themes**. Includes a Preview Sandbox toggle in Settings for testing in Expo Go & Web.
 - **Offline-First Remote JSON Sync:** Ships with a bundled snapshot (`data/releases.json`) and fetches updates from any hosted JSON URL with zero Google Play resubmissions.
 
 ## Commands

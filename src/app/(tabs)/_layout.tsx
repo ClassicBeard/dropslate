@@ -2,7 +2,7 @@ import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import { Tabs } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { Archive, Bell, CalendarDays, Package } from 'lucide-react-native';
+import { Archive, Bell, CalendarDays, Newspaper, Package } from 'lucide-react-native';
 import { useTheme } from '../../context/ThemeContext';
 import { useWatchlist } from '../../context/WatchlistContext';
 import { FONTS } from '../../theme/tokens';
@@ -46,6 +46,13 @@ export default function TabLayout() {
         options={{
           title: 'UK Drops',
           tabBarIcon: ({ color, size }) => <Package size={size - 2} color={color} />,
+        }}
+      />
+      <Tabs.Screen
+        name="news"
+        options={{
+          title: 'News',
+          tabBarIcon: ({ color, size }) => <Newspaper size={size - 2} color={color} />,
         }}
       />
       <Tabs.Screen

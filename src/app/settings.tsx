@@ -167,12 +167,12 @@ export default function SettingsScreen() {
             </View>
             <View style={{ flex: 1, gap: 2 }}>
               <Text style={[styles.sectionTitle, { color: colors.textPrimary }]}>
-                {isPro ? 'DropSlate Pro Active' : `Unlock DropSlate Pro · ${priceDisplay}`}
+                {isPro ? 'Drop Slate Pro Active' : `Unlock Drop Slate Pro · ${priceDisplay}`}
               </Text>
               <Text style={[styles.helperText, { color: colors.textSecondary }]}>
                 {isPro
-                  ? 'Early alerts, 1-tap calendar export & all accent themes unlocked.'
-                  : 'One-time supporter unlock · No subscriptions'}
+                  ? 'Ad-free forever, early alerts, calendar export & all accent themes unlocked.'
+                  : 'One-time supporter unlock · Ad-free forever · No subscriptions'}
               </Text>
             </View>
           </View>
@@ -477,12 +477,12 @@ export default function SettingsScreen() {
           <View style={styles.cardHeader}>
             <Info size={16} color={colors.textMuted} />
             <Text style={[styles.sectionTitle, { color: colors.textPrimary }]}>
-              About DropSlate
+              About Drop Slate
             </Text>
           </View>
           <Text style={[styles.helperText, { color: colors.textMuted }]}>
-            DropSlate v1.0.0 · Independent TCG release calendar for collectors tracking English,
-            Japanese, Simplified Chinese, Traditional Chinese sets and UK sealed drops.
+            Drop Slate v1.0.0 · Dedicated UK collector hub for TCG news, Pokémon Center UK
+            updates, UK sealed drops, and global EN, JP, CN-S &amp; CN-T set release dates.
           </Text>
           <Text style={[styles.disclaimerText, { color: colors.textMuted }]}>
             Unofficial fan-made reference app. Not affiliated with, endorsed, or sponsored by

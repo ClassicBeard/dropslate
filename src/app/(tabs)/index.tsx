@@ -139,7 +139,7 @@ export default function UpcomingScreen() {
               <View style={[styles.brandMark, { backgroundColor: colors.accent }]}>
                 <Sparkles size={13} color="#FFFFFF" />
               </View>
-              <Text style={[styles.brandName, { color: colors.textPrimary }]}>DropSlate</Text>
+              <Text style={[styles.brandName, { color: colors.textPrimary }]}>Drop Slate</Text>
               {isPro ? (
                 <Pressable onPress={() => router.push('/pro')} style={styles.proPill}>
                   <Crown size={10} color="#F59E0B" />
@@ -148,7 +148,7 @@ export default function UpcomingScreen() {
               ) : null}
             </View>
             <Text style={[styles.headerSubtitle, { color: colors.textMuted }]}>
-              EN · JP · CN Sets & UK Releases
+              UK TCG Hub · EN, JP, CN Sets &amp; UK Drops
             </Text>
           </View>
 

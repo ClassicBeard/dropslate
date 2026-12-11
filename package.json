@@ -37,6 +37,7 @@
     "export-csv": "node scripts/export-feed-to-csv.mjs",
     "sync-sheet": "node scripts/sync-sheet-to-feed.mjs",
     "sync-live": "node scripts/sync-sheet-to-feed.mjs --sets \"https://docs.google.com/spreadsheets/d/e/2PACX-1vQYolEBKST5KZIMELTnCmplLJm2LtOU3ZmDMlrm5X8cpawrolaKq7M8hHudhkhbiZqCLCoPopukyPZf/pub?gid=1347360358&single=true&output=csv\" --uk \"https://docs.google.com/spreadsheets/d/e/2PACX-1vQYolEBKST5KZIMELTnCmplLJm2LtOU3ZmDMlrm5X8cpawrolaKq7M8hHudhkhbiZqCLCoPopukyPZf/pub?gid=2109626553&single=true&output=csv\"",
+    "sync-news": "node scripts/sync-news.mjs",
     "test-dates": "node scripts/test-dates.ts",
     "typecheck": "tsc --noEmit"
   },

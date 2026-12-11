@@ -17,6 +17,7 @@ import {
   Crown,
   Palette,
   RotateCcw,
+  ShieldCheck,
   Sparkles,
   X,
 } from 'lucide-react-native';
@@ -25,6 +26,13 @@ import { useTheme } from '../context/ThemeContext';
 import { FONTS, RADII, SPACING } from '../theme/tokens';
 
 const PERKS = [
+  {
+    icon: ShieldCheck,
+    color: '#06B6D4',
+    title: 'Ad-Free Forever',
+    description:
+      'Guaranteed clean, banner-free browsing forever — even if ads or sponsor banners are introduced for free users later.',
+  },
   {
     icon: BellRing,
     color: '#3B82F6',
@@ -44,14 +52,14 @@ const PERKS = [
     color: '#F59E0B',
     title: 'Collector Accent Themes',
     description:
-      'Customise DropSlate with 4 extra accent palettes: JP Crimson, Imperial Gold, Emerald Ray, and Royal Violet.',
+      'Customise Drop Slate with 4 extra accent palettes: JP Crimson, Imperial Gold, Emerald Ray, and Royal Violet.',
   },
   {
     icon: Sparkles,
     color: '#8B5CF6',
-    title: 'Support Indie Development',
+    title: 'Support UK Indie Development',
     description:
-      'One small payment funds ongoing EN, JP, CN-S, CN-T & UK release updates plus upcoming Android Home Screen widgets.',
+      'One small payment funds ongoing UK TCG news, EN/JP/CN set tracking & upcoming Android Home Screen countdown widgets.',
   },
 ];
 
@@ -81,7 +89,7 @@ export default function ProUpgradeScreen() {
   return (
     <SafeAreaView style={[styles.safe, { backgroundColor: colors.background }]} edges={['top']}>
       <View style={styles.topBar}>
-        <Text style={[styles.topTitle, { color: colors.textSecondary }]}>DropSlate Pro</Text>
+        <Text style={[styles.topTitle, { color: colors.textSecondary }]}>Drop Slate Pro</Text>
         <Pressable
           onPress={() => router.back()}
           hitSlop={10}
@@ -119,7 +127,7 @@ export default function ProUpgradeScreen() {
             </View>
 
             <Text style={[styles.heroTitle, { color: colors.textPrimary }]}>
-              {isPro ? 'You Are a Pro Supporter' : 'Unlock DropSlate Pro'}
+              {isPro ? 'You Are a Pro Supporter' : 'Unlock Drop Slate Pro'}
             </Text>
 
             <Text style={[styles.heroSubtitle, { color: colors.textSecondary }]}>
@@ -200,7 +208,7 @@ export default function ProUpgradeScreen() {
           >
             <CheckCircle2 size={20} color={colors.success} />
             <Text style={[styles.unlockedText, { color: colors.textPrimary }]}>
-              DropSlate Pro is unlocked — enjoy early alerts, calendar export & custom themes!
+              Drop Slate Pro is unlocked — enjoy ad-free browsing, early alerts, calendar export & custom themes!
             </Text>
           </View>
         ) : (
@@ -219,7 +227,7 @@ export default function ProUpgradeScreen() {
                 <>
                   <Crown size={18} color="#0B0E14" />
                   <Text style={styles.buyBtnText}>
-                    Unlock DropSlate Pro · {priceDisplay}
+                    Unlock Drop Slate Pro · {priceDisplay}
                   </Text>
                 </>
               )}

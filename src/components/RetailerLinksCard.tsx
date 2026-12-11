@@ -103,7 +103,7 @@ export function RetailerLinksCard({ item }: RetailerLinksCardProps) {
 
       <Text style={[styles.disclosure, { color: colors.textMuted }]}>
         Affiliate links may earn a small commission at no extra cost to you — helping keep
-        DropSlate free.
+        Drop Slate free.
       </Text>
     </View>
   );

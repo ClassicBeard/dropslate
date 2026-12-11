@@ -5,7 +5,7 @@ import { triggerImpactHaptic, triggerSuccessHaptic } from '../utils/haptics';
 const PRO_STATUS_KEY = '@dropslate/pro_unlocked_v1';
 
 export const PRO_PRODUCT_ID = 'dropslate_pro_lifetime';
-export const PRO_PRICE_DISPLAY = '£1.99';
+export const PRO_PRICE_DISPLAY = '£2.99';
 
 /**
  * Google Play Billing / RevenueCat adapter slot.
@@ -15,7 +15,7 @@ export const PRO_PRICE_DISPLAY = '£1.99';
  *
  * When ready for Google Play production (EAS Build):
  * 1. Run: npx expo install react-native-purchases
- * 2. Configure Google Play in-app product `dropslate_pro_lifetime` (£1.99 non-consumable)
+ * 2. Configure Google Play in-app product `dropslate_pro_lifetime` (£2.99 non-consumable)
  * 3. Wire Purchases.configure({ apiKey: process.env.EXPO_PUBLIC_RC_ANDROID_KEY })
  *    and replace purchasePro / restorePurchases below with RevenueCat SDK calls.
  */
@@ -59,7 +59,7 @@ export function ProProvider({ children }: { children: React.ReactNode }) {
       triggerSuccessHaptic();
       return {
         success: true,
-        message: 'DropSlate Pro unlocked! Thank you for supporting the app.',
+        message: 'Drop Slate Pro unlocked! Thank you for supporting the app.',
       };
     } finally {
       setIsProcessing(false);
@@ -77,7 +77,7 @@ export function ProProvider({ children }: { children: React.ReactNode }) {
       const active = stored === 'true';
       setIsPro(active);
       return active
-        ? { restored: true, message: 'DropSlate Pro purchase restored!' }
+        ? { restored: true, message: 'Drop Slate Pro purchase restored!' }
         : { restored: false, message: 'No previous Pro purchase found on this device.' };
     } finally {
       setIsProcessing(false);

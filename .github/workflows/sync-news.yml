@@ -1,0 +1,37 @@
+name: Sync Live UK TCG News Feed
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Refreshes every 6 hours automatically
+    - cron: '15 */6 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  sync-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Fetch and aggregate UK & global TCG RSS feeds
+        run: node scripts/sync-news.mjs
+
+      - name: Commit updated data/news.json if changed
+        run: |
+          if git diff --quiet data/news.json; then
+            echo "No new TCG news articles."
+            exit 0
+          fi
+          git config user.name "Drop Slate News Bot"
+          git config user.email "bot@dropslate.app"
+          git add data/news.json
+          git commit -m "chore(news): update live UK & global TCG news feed"
+          git push

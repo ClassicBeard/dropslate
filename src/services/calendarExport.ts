@@ -21,7 +21,7 @@ function buildEventDetails(item: ReleaseItem): { title: string; notes: string } 
       'Includes:',
       ...item.contents.map((c) => `• ${c}`),
       '',
-      'Added via DropSlate TCG Calendar',
+      'Added via Drop Slate UK TCG Hub',
     ].filter(Boolean);
     return {
       title: `TCG Drop (UK): ${item.name}`,
@@ -35,7 +35,7 @@ function buildEventDetails(item: ReleaseItem): { title: string; notes: string } 
     item.highlight ? `\n${item.highlight}` : '',
     item.notes ? `\nNote: ${item.notes}` : '',
     '',
-    'Added via DropSlate TCG Calendar',
+    'Added via Drop Slate UK TCG Hub',
   ].filter(Boolean);
 
   return {

@@ -1,19 +1,10 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-12T22:17:02.528Z",
+    "updatedAt": "2026-12-13T13:32:10.113Z",
     "sourceName": "Drop Slate UK TCG News Feed"
   },
   "articles": [
-    {
-      "id": "579da32b533a",
-      "title": "The Pokémon TCG 30th Celebration Elite Trainer Box is back in stock for Black Friday: Buy at market price",
-      "summary": "Read the latest Mashable coverage on The Pokémon TCG 30th Celebration Elite Trainer Box is back in stock for Black Friday: Buy at market price.",
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYnlFcEpCRFNHNW5MMWVBbW1reWhjQ0U4ZUFlSGUxWjRIdXR2M3o2X3FzQ2dtYUx0V1Z6clJ1N0Z3Yk9XemJTZEx3dVJETk5BREx1cXhhRFVvVE0tUGlpc0xSNFEzQUtTYU5QZDBnWWNCdC1MREo2QnVmZ1hGcFNHRU5hVFVlbjl6dFFJbjEycFZscDRUMlNwbTI1SVJCUQ?oc=5",
-      "publishedAt": "2026-12-12T17:49:58.000Z",
-      "category": "set-reveal"
-    },
     {
       "id": "92ad453701a4",
       "title": "Prismatic Evolutions & Delta Reign ETBs Drop On Amazon at Low Prices",
@@ -48,6 +39,15 @@
       "source": "Total Cards UK",
       "url": "https://totalcards.net/blogs/pokemon/pokemon-tcg-aura-seeker-m7-full-card-list-all-114-cards-by-collector-number",
       "publishedAt": "2026-11-27T17:49:06.000Z",
+      "category": "set-reveal"
+    },
+    {
+      "id": "579da32b533a",
+      "title": "The Pokémon TCG 30th Celebration Elite Trainer Box is back in stock for Black Friday: Buy at market price",
+      "summary": "Read the latest Mashable coverage on The Pokémon TCG 30th Celebration Elite Trainer Box is back in stock for Black Friday: Buy at market price.",
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYnlFcEpCRFNHNW5MMWVBbW1reWhjQ0U4ZUFlSGUxWjRIdXR2M3o2X3FzQ2dtYUx0V1Z6clJ1N0Z3Yk9XemJTZEx3dVJETk5BREx1cXhhRFVvVE0tUGlpc0xSNFEzQUtTYU5QZDBnWWNCdC1MREo2QnVmZ1hGcFNHRU5hVFVlbjl6dFFJbjEycFZscDRUMlNwbTI1SVJCUQ?oc=5",
+      "publishedAt": "2026-11-27T10:42:13.000Z",
       "category": "set-reveal"
     },
     {
@@ -213,6 +213,15 @@
       "category": "uk-news"
     },
     {
+      "id": "304148615fe8",
+      "title": "New Pokemon TCG Premium Binders to Release Featuring Numbered Pokedex Slots for All 1,025 Pokemon!",
+      "summary": "Read the latest PokeBeach coverage on New Pokemon TCG Premium Binders to Release Featuring Numbered Pokedex Slots for All 1,025 Pokemon!.",
+      "source": "PokeBeach",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNb2VOLUt4WDFPTWZyN2JFYnlUbEI3aHgzWU9WeFRFZFBXSkd6eWdBSC1DM3J3ZTlXeS1nREw5R25kQVc5S0dCWEJDZU9sZXhHNThQcDZnN045dHFYWGRvVFpNem5FbzltRGpJQWwwZ2dvUGZoWktKaFZyT3lFbmd5NDV1RHdRa3hSSk9TcDVrU0FERHYxdXpxVFNURDVpdGJZSENiM3FMa3pKRWVjNDdNeFJHUGJVNm4tUmZ4by1RV3Y4SHB6NEt3Y3ln?oc=5",
+      "publishedAt": "2026-09-24T07:00:00.000Z",
+      "category": "set-reveal"
+    },
+    {
       "id": "8489adfa9c24",
       "title": "Pokémon 30th Celebration Full Card List - Every Card From the Japanese Set (M6a) Revealed",
       "summary": "The full Japanese card list for Pokémon 30th Celebration (M6a) has been revealed — all 30 Pikachu, the 30-card Classic Collection, the debut Futuristic Rare rarity by YOSHIROTTE…",
@@ -264,15 +273,6 @@
       "source": "Total Cards UK",
       "url": "https://totalcards.net/blogs/pokemon/delta-reign-tcg-set-officially-revealed-for-november-full-product-lineup",
       "publishedAt": "2026-08-20T14:05:24.000Z",
-      "category": "set-reveal"
-    },
-    {
-      "id": "835fa55a7b5d",
-      "title": "Legendary Birds Revealed for Pokémon's 30th Celebration Set",
-      "summary": "TPCi has revealed Articuno, Zapdos, and Moltres from the upcoming Pokémon 30th Celebration set, plus another Pikachu card, ahead of the set's worldwide release on September 16th…",
-      "source": "Total Cards UK",
-      "url": "https://totalcards.net/blogs/pokemon/legendary-birds-revealed-for-pokemons-30th-celebration-set",
-      "publishedAt": "2026-08-20T08:17:59.000Z",
       "category": "set-reveal"
     }
   ]

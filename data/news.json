@@ -1,19 +1,10 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-13T13:32:10.113Z",
+    "updatedAt": "2026-12-14T07:59:14.308Z",
     "sourceName": "Drop Slate UK TCG News Feed"
   },
   "articles": [
-    {
-      "id": "92ad453701a4",
-      "title": "Prismatic Evolutions & Delta Reign ETBs Drop On Amazon at Low Prices",
-      "summary": "Read the latest Joseph Writer Anderson coverage on Prismatic Evolutions & Delta Reign ETBs Drop On Amazon at Low Prices.",
-      "source": "Joseph Writer Anderson",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMHhFTklQS0ZVU0FTV08wdmFjektnMkNTMHVNWG5iM3I3SzBzcVd6WkhxRWZHS1VYc0gwTzdERHBKRktQbFZHc3VwSlpqSzRNRXA4QUtiUWVsZnlMM2RGM2RYejA5LU9nNGJsNGNVV3liZHhKVjVFUE9GWlN5bkEzRjJfNTl0cmtKaG9EelNzaUFveUtLWjBZeWxxVmh6Y21mSUZhQkRvVGFGTlk2dWZ5SWpkOA?oc=5",
-      "publishedAt": "2026-12-10T19:57:48.000Z",
-      "category": "set-reveal"
-    },
     {
       "id": "eff953724519",
       "title": "\"Pokemon: Wild Card\" TCG Movie to Release in Summer 2027, New Trailer Released!",
@@ -33,30 +24,30 @@
       "category": "set-reveal"
     },
     {
+      "id": "c863cc65d7fc",
+      "title": "Pokémon TCG Pocket’s New Set Officially Reveals Return of Beloved Legendary",
+      "summary": "Read the latest Polygon.com coverage on Pokémon TCG Pocket’s New Set Officially Reveals Return of Beloved Legendary.",
+      "source": "Polygon.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNVVYZVJIc2xraWFRMFotY2EtTWpjYS1YUGo4YUFFeHQ0ZDNISm1NWjlORVV4VEl0X09JWVVGZVBFLURrZFBFS0VBUzVXMWhnQVNockpmcEdWZFdlSzgxOXJ2TDFEVG1LT3o0VTZZSFpUTi1CVVk2WS0wdnVxa1hndTlicTZYUGZyalBr?oc=5",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "category": "set-reveal"
+    },
+    {
+      "id": "53bca94fe5f4",
+      "title": "Best Pokémon TCG deal: Destined Rivals Elite Trainer Box under market price",
+      "summary": "Read the latest Mashable coverage on Best Pokémon TCG deal: Destined Rivals Elite Trainer Box under market price.",
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMUVna3p2Tl9NQXpwakN5cnE3Q3NHQjJYZXpLVkR4UTZTNGVHeklXdXBoYUpqb2RVd2lkUjBvaXdVZjBLcE9uVWYxdUthTlk0ZDg2Wkk3Z08teVFBeVJ2QWlVcEl2NlVMQUdtVjBFYUpUb00yaFd4ZnNTd3QtcEowQ0NXeE83U0E?oc=5",
+      "publishedAt": "2026-11-29T11:34:32.000Z",
+      "category": "set-reveal"
+    },
+    {
       "id": "eac1c11d92d4",
       "title": "Aura Seeker Card List (M7): All 114 Cards, SIR/SAR Chase Cards and Spoilers",
       "summary": "Complete Aura Seeker (M7) card list with all 114 cards by collector number, SIR/SAR and MUR chase cards, Art Rare and Super Rare lists, spoilers, FAQ and a full image gallery. More",
       "source": "Total Cards UK",
       "url": "https://totalcards.net/blogs/pokemon/pokemon-tcg-aura-seeker-m7-full-card-list-all-114-cards-by-collector-number",
       "publishedAt": "2026-11-27T17:49:06.000Z",
-      "category": "set-reveal"
-    },
-    {
-      "id": "579da32b533a",
-      "title": "The Pokémon TCG 30th Celebration Elite Trainer Box is back in stock for Black Friday: Buy at market price",
-      "summary": "Read the latest Mashable coverage on The Pokémon TCG 30th Celebration Elite Trainer Box is back in stock for Black Friday: Buy at market price.",
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYnlFcEpCRFNHNW5MMWVBbW1reWhjQ0U4ZUFlSGUxWjRIdXR2M3o2X3FzQ2dtYUx0V1Z6clJ1N0Z3Yk9XemJTZEx3dVJETk5BREx1cXhhRFVvVE0tUGlpc0xSNFEzQUtTYU5QZDBnWWNCdC1MREo2QnVmZ1hGcFNHRU5hVFVlbjl6dFFJbjEycFZscDRUMlNwbTI1SVJCUQ?oc=5",
-      "publishedAt": "2026-11-27T10:42:13.000Z",
-      "category": "set-reveal"
-    },
-    {
-      "id": "012193aa4728",
-      "title": "Talonflame ex Takes Flight — A look into Delta Reign’s Strongest Card",
-      "summary": "Read the latest PokeBeach coverage on Talonflame ex Takes Flight — A look into Delta Reign’s Strongest Card.",
-      "source": "PokeBeach",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc2pmTUhqcGNZc21Kcmg3ajJHNWZMWklCVzdMMVQ4b2xOeUctRHpqRXJFRlo1ZGdIYzdrNjI4ZGpXVm9OeHRmU2sxTmhwbHFkOXVYSWRIMlEtalNnSjdLRENrZnV6b0NMQ085ZC1ONWlEekJHbUN6RzVoZmFKLWVVaXFHeU5BUURXWTN6eUtCdS1DQldtX09RLTRsa19pTjhSVWc?oc=5",
-      "publishedAt": "2026-11-24T08:00:00.000Z",
       "category": "set-reveal"
     },
     {
@@ -120,7 +111,7 @@
       "source": "Pokemon.com",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN3hHOW5zZzdmSHFLLTV1X2F2bUhnX2Izakd0eGN2T0lVOFc0ejE4QTRleENYOXF5TUJhaG1KYlZ2bVVHSWpzY2pnZ1dfWnlhWXRxV2VCWER4U05ZYUptTUpsQ1VuYzN6M2RvU2VuZGdLcGVXdTBaZ1hBR1owQjFwaGdBRHV5UDZ1LWpDa1R2QjRTSTR1QzE4?oc=5",
       "publishedAt": "2026-11-02T08:00:00.000Z",
-      "category": "uk-news"
+      "category": "set-reveal"
     },
     {
       "id": "1cf18c61d2c2",
@@ -138,6 +129,15 @@
       "source": "Total Cards UK",
       "url": "https://totalcards.net/blogs/pokemon/mcdonalds-pokemon-happy-meal-returns-15-toys-and-15-pokemon-tcg-cards",
       "publishedAt": "2026-10-29T16:24:17.000Z",
+      "category": "set-reveal"
+    },
+    {
+      "id": "409d1ad82b00",
+      "title": "“Pokemon TCG Valentine’s Box” Revealed for January!",
+      "summary": "Read the latest PokeBeach coverage on “Pokemon TCG Valentine’s Box” Revealed for January!.",
+      "source": "PokeBeach",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcm9lV19jeFZfaGZNOWZyVmozZUVMMHdCMzhmRmd2VkcySk14a0xJOVZNUmluYmVvRENsb3ZTOW5rd2o2akpJYU5NcmowcTFZVWlPX0V5S05EdEYxWlNiT1pIalM3blBIdV94b0lheDlNNUNKbkk4d2VmNUF0eUExY0NycEJMaF90?oc=5",
+      "publishedAt": "2026-10-29T07:00:00.000Z",
       "category": "set-reveal"
     },
     {

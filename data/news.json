@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16T05:58:35.270Z",
+    "updatedAt": "2026-12-16T17:17:12.942Z",
     "sourceName": "Drop Slate UK TCG News Feed"
   },
   "articles": [
@@ -11,7 +11,7 @@
       "summary": "Read the latest PokeBeach coverage on \"Legend of the Silver Ocean\" All 132 Cards Revealed from \"Pocket!\".",
       "source": "PokeBeach",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbEkxYUVTMjVudW5DQkJDNHAydHJJX3cwbUpIWEwxZGhUUXZiT2w5a1JFbjNvU0lLWDhlUlJ3RW1wUExoQ0NhdEVQSTB6alg2WTA0cm5Hbk9sRnNxYWpCWXF4OVdfV1FpVzFOalBkWlJHRVpFWE1vX2NDYXExU3ZQNm0zaDQ5WE5WMWNGYW14a09KUnFxRHE3MTNmQQ?oc=5",
-      "publishedAt": "2026-12-16T01:43:04.000Z",
+      "publishedAt": "2026-12-16T09:34:45.000Z",
       "category": "set-reveal"
     },
     {
@@ -60,12 +60,12 @@
       "category": "set-reveal"
     },
     {
-      "id": "53bca94fe5f4",
-      "title": "Best Pokémon TCG deal: Destined Rivals Elite Trainer Box under market price",
-      "summary": "Read the latest Mashable coverage on Best Pokémon TCG deal: Destined Rivals Elite Trainer Box under market price.",
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMUVna3p2Tl9NQXpwakN5cnE3Q3NHQjJYZXpLVkR4UTZTNGVHeklXdXBoYUpqb2RVd2lkUjBvaXdVZjBLcE9uVWYxdUthTlk0ZDg2Wkk3Z08teVFBeVJ2QWlVcEl2NlVMQUdtVjBFYUpUb00yaFd4ZnNTd3QtcEowQ0NXeE83U0E?oc=5",
-      "publishedAt": "2026-11-29T11:34:32.000Z",
+      "id": "8a024f75a7ea",
+      "title": "Pokemon ex★ Series Set Sizes Revealed — A Return to Huge Sets?!",
+      "summary": "Read the latest PokeBeach coverage on Pokemon ex★ Series Set Sizes Revealed — A Return to Huge Sets?!.",
+      "source": "PokeBeach",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeVl1dXpUTXp2TXV4dVlIM1ZnOFFxRFJJY2VWUFI5LUtHaWRxQkNfQzE0aFR1V0tJSGU4RzJKTEpBVW9DOGZnX0tKRXBadVZYTFJISUhNOWRXeTA3TFFwQTFVU1ZyeW9RQWFQUm9fYjJLckljSUp5OFRaaUw5eHdKQkE2MUR0aDFhdERodVA2ZjIwbGZ0ZVM3TXVacHdRdnJNai00?oc=5",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
       "category": "set-reveal"
     },
     {
@@ -186,15 +186,6 @@
       "category": "set-reveal"
     },
     {
-      "id": "fa6244249420",
-      "title": "\"Dual Fusion\" Set Revealed for \"Pocket\" Featuring Dual-Type Pokemon!",
-      "summary": "Read the latest PokeBeach coverage on \"Dual Fusion\" Set Revealed for \"Pocket\" Featuring Dual-Type Pokemon!.",
-      "source": "PokeBeach",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ084YThzTEVxc1p0TnAwc0U1Wktwc0hram94VC0wbk9FbERka3hWcTlpaWJmVkVzYXFuQVhCSTJUYUJrY2t0YzJFUXd1UTZJYlV2emg4M1k2YThqaEtXN1ZpXzBHdG1sWGF5aWYtVXZ1WVFXYm9xeUE0VzVPNHZlelFOc01scFk2dFpYUGFza1h6c0M4MEtxVUJYWWlGZw?oc=5",
-      "publishedAt": "2026-10-20T07:00:00.000Z",
-      "category": "set-reveal"
-    },
-    {
       "id": "677922666787",
       "title": "Check Out Every Pokémon TCG Product Release in October 2026",
       "summary": "Read the latest Pokemon.com coverage on Check Out Every Pokémon TCG Product Release in October 2026.",
@@ -273,6 +264,15 @@
       "source": "Total Cards UK",
       "url": "https://totalcards.net/blogs/pokemon/legendary-birds-revealed-for-pokemons-30th-celebration-set",
       "publishedAt": "2026-08-20T08:17:59.000Z",
+      "category": "set-reveal"
+    },
+    {
+      "id": "ec6a77db9997",
+      "title": "Pokémon TCG Pocket: Team Rocket’s Ambition Expansion Is Coming Soon",
+      "summary": "Read the latest Pokemon.com coverage on Pokémon TCG Pocket: Team Rocket’s Ambition Expansion Is Coming Soon.",
+      "source": "Pokemon.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY2VrWTVNeGxXSmkwOFRRdFpKTnAxTE5saFB2eXIyald2Y2ljREFhcl9VUDJXVlFuWEVrQWRnazJ5Q2Y3YjY2NFBWZUYzZzF5MWQ4eUdaUDNvbVlRSUNxZ2FHRjR1ejdRQ05GLUVUeXBkZkJlV1hiajVPTW10NHlUUjZYMV9kaWdIM3ctdExsTUhzQXBaaGpFWEoxM3F3Zw?oc=5",
+      "publishedAt": "2026-08-20T07:00:00.000Z",
       "category": "set-reveal"
     }
   ]

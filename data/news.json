@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-17T00:08:41.796Z",
+    "updatedAt": "2026-12-17T05:56:40.383Z",
     "sourceName": "Drop Slate UK TCG News Feed"
   },
   "articles": [
@@ -30,15 +30,6 @@
       "source": "PokeBeach",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObjFIazUwOGF3LU1GaGN5dC0tR2d5VTRMVEIzM3hpdEhxUnppTml3dER4U25VWkVnZzN5dTJmTTduOGNxOHQ0Rkk4eFVZN0NYWUo5OGR6SGJTd29paGRISWNJM1NJU3JyUkNxckZFUG1QM0pnTnZlbmdlT3N3LWRaSnZ0VTZORWhvd2hoMW1YWTFPRmh3X2ppZjd1OFRTX2xLN0EwVjlMZDg2cy1Y?oc=5",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "category": "set-reveal"
-    },
-    {
-      "id": "e513bdb6da22",
-      "title": "Pokémon Tcg Confirms New Set Releasing November 27",
-      "summary": "Read the latest IMDb coverage on Pokémon Tcg Confirms New Set Releasing November 27.",
-      "source": "IMDb",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xcG5CX2JlVWpLNHNGd3lRelJCTmd0THlMcTVTZHBGUkNfVXE5dm8yR2l0OTZUS2dXMHBFSVUwaDlSOUpuTDdPZFRSS1gzb0xoZzdicmpObHNIYUU?oc=5",
-      "publishedAt": "2026-12-05T09:05:30.000Z",
       "category": "set-reveal"
     },
     {
@@ -75,6 +66,15 @@
       "source": "PokeBeach",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeVl1dXpUTXp2TXV4dVlIM1ZnOFFxRFJJY2VWUFI5LUtHaWRxQkNfQzE0aFR1V0tJSGU4RzJKTEpBVW9DOGZnX0tKRXBadVZYTFJISUhNOWRXeTA3TFFwQTFVU1ZyeW9RQWFQUm9fYjJLckljSUp5OFRaaUw5eHdKQkE2MUR0aDFhdERodVA2ZjIwbGZ0ZVM3TXVacHdRdnJNai00?oc=5",
       "publishedAt": "2026-11-30T08:00:00.000Z",
+      "category": "set-reveal"
+    },
+    {
+      "id": "53bca94fe5f4",
+      "title": "Best Pokémon TCG deal: Destined Rivals Elite Trainer Box under market price",
+      "summary": "Read the latest Mashable coverage on Best Pokémon TCG deal: Destined Rivals Elite Trainer Box under market price.",
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMUVna3p2Tl9NQXpwakN5cnE3Q3NHQjJYZXpLVkR4UTZTNGVHeklXdXBoYUpqb2RVd2lkUjBvaXdVZjBLcE9uVWYxdUthTlk0ZDg2Wkk3Z08teVFBeVJ2QWlVcEl2NlVMQUdtVjBFYUpUb00yaFd4ZnNTd3QtcEowQ0NXeE83U0E?oc=5",
+      "publishedAt": "2026-11-29T11:34:32.000Z",
       "category": "set-reveal"
     },
     {
@@ -130,15 +130,6 @@
       "url": "https://totalcards.net/blogs/pokemon/pokemon-tcg-valentines-box-revealed-20-collect-and-share-booster-packs",
       "publishedAt": "2026-11-17T10:08:58.000Z",
       "category": "set-reveal"
-    },
-    {
-      "id": "a82bf89073b3",
-      "title": "Pokémon TCG: Full Release Schedule for 2026 and Beyond",
-      "summary": "Read the latest IGN coverage on Pokémon TCG: Full Release Schedule for 2026 and Beyond.",
-      "source": "IGN",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQemVmZEpoOXFDeTR0M2MwUUFSWlFlbDEyb3ZoWnUyWnJlMUhDbDRMWFUtb0ZBaTlBRFpqcHBsTV9VQW83WTl1b1RpOHVxcF9vbENvNTE3Si1KMGJ5RWdRalcyWTU1QmRwM0c4dW0yRmstOEozdjNESnU1NDBhcnhtdDRB?oc=5",
-      "publishedAt": "2026-11-09T08:00:00.000Z",
-      "category": "uk-news"
     },
     {
       "id": "917ac88e5a32",
@@ -202,6 +193,15 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM3dHMHpiMnQzZlFLcmxEck9nX1ZBeU11bXhYNEN4eVprNm9NT0s1c3hLUmdPRHZVdEZfRnhiQzU1OVNCT0xHMmRNTmtnMjdIbktja2Q2X0EtX05mV3pJS0NHTHk0SFpiUDFIUE40dVM2aWxBcERBeTZuSHVlOUNQOGpHODZJaHpVR1ZLMmlqcGJrcGxQWWc?oc=5",
       "publishedAt": "2026-10-01T07:00:00.000Z",
       "category": "uk-news"
+    },
+    {
+      "id": "d847d1306b21",
+      "title": "Carpe Diem – Seizing Opportunity in the Pokemon TCG",
+      "summary": "Read the latest PokeBeach coverage on Carpe Diem – Seizing Opportunity in the Pokemon TCG.",
+      "source": "PokeBeach",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3anRHbjB4VWRZb2ZwWnd1YmJXUkx1VUZFSnBlTXM1djRLZi1jbExuWDRuZnB3UXBpX19uR1FhS1A4Y3dFRjhQdVlKZw?oc=5",
+      "publishedAt": "2026-09-30T07:00:00.000Z",
+      "category": "set-reveal"
     },
     {
       "id": "2ceafe49bf2d",

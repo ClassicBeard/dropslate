@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-17T13:11:25.488Z",
+    "updatedAt": "2026-12-17T22:08:34.576Z",
     "sourceName": "Drop Slate UK TCG News Feed"
   },
   "articles": [
@@ -11,7 +11,7 @@
       "summary": "Read the latest Mashable coverage on Best Pokémon TCG deal: Delta Reign Elite Trainer Box drops to an all-time low price.",
       "source": "Mashable",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1R0UXRSQzdZQ2xndTJjY0ZKbVlVNk95cmwyX0tXc2RFZUZnQ2ZVemg4R2daS0d2V0ZubElscXBBaUlmVWF6RWI5ZFM4NkIxdV9BSXJlLWJMSXhueWZSRVU5ZmtlYkpoNlVacHlRenlYbjNaTDBGUGtLYnlUOHRGS1U5OUt2RWJTWGdkVQ?oc=5",
-      "publishedAt": "2026-12-17T12:30:59.000Z",
+      "publishedAt": "2026-12-17T12:13:18.000Z",
       "category": "set-reveal"
     },
     {
@@ -20,7 +20,7 @@
       "summary": "Read the latest Mashable coverage on Last-minute Pokémon deals: Shop 30th Celebration, Mega Forces Tins, Ascended Heroes, Lego, and more.",
       "source": "Mashable",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LX2dMMFlCSEQtdHRVU0t0ZUtvZDVGcm5BaDBtbml0QmNVQk5UZUQtX2hQWXdQcTJkU3poUXh6cHYtZnVPX1ZuUXFQby1Nak5LaTVtSjZtOTlvaFgtZ1c3Z1JXUmFhcFA5UWFNUy1HWmdWVEZZRWRYSWdydw?oc=5",
-      "publishedAt": "2026-12-17T11:25:42.000Z",
+      "publishedAt": "2026-12-17T11:04:14.000Z",
       "category": "set-reveal"
     },
     {
@@ -38,16 +38,16 @@
       "summary": "Read the latest Mashable coverage on Best Pokémon TCG Deal: Prismatic Evolutions Elite Trainer Box is well under market price.",
       "source": "Mashable",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSGlUWVVnU0J4N0xsU0N6M2gxNGFLTWpBWWhTU2s3VW9YUW9zeU5ETnVrS2d4UkpvZ1o1ZGIxOEgxWVV5SDJ5Z2FXcmVjejdCSFlzYjBCWU10MHI3MGR4MGxsTDR2NmM3ODBPZmpISF8xaG5IT0tlTG1va0NfUmFXSHlmU3JyTXQ2dXc?oc=5",
-      "publishedAt": "2026-12-14T12:26:27.000Z",
+      "publishedAt": "2026-12-14T12:07:18.000Z",
       "category": "set-reveal"
     },
     {
-      "id": "e513bdb6da22",
-      "title": "Pokémon Tcg Confirms New Set Releasing November 27",
-      "summary": "Read the latest IMDb coverage on Pokémon Tcg Confirms New Set Releasing November 27.",
-      "source": "IMDb",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xcG5CX2JlVWpLNHNGd3lRelJCTmd0THlMcTVTZHBGUkNfVXE5dm8yR2l0OTZUS2dXMHBFSVUwaDlSOUpuTDdPZFRSS1gzb0xoZzdicmpObHNIYUU?oc=5",
-      "publishedAt": "2026-12-05T09:05:30.000Z",
+      "id": "eff953724519",
+      "title": "\"Pokemon: Wild Card\" TCG Movie to Release in Summer 2027, New Trailer Released!",
+      "summary": "Read the latest PokeBeach coverage on \"Pokemon: Wild Card\" TCG Movie to Release in Summer 2027, New Trailer Released!.",
+      "source": "PokeBeach",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObjFIazUwOGF3LU1GaGN5dC0tR2d5VTRMVEIzM3hpdEhxUnppTml3dER4U25VWkVnZzN5dTJmTTduOGNxOHQ0Rkk4eFVZN0NYWUo5OGR6SGJTd29paGRISWNJM1NJU3JyUkNxckZFUG1QM0pnTnZlbmdlT3N3LWRaSnZ0VTZORWhvd2hoMW1YWTFPRmh3X2ppZjd1OFRTX2xLN0EwVjlMZDg2cy1Y?oc=5",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
       "category": "set-reveal"
     },
     {
@@ -74,6 +74,15 @@
       "summary": "Read the latest PokeBeach coverage on How to Improve at the Pokémon TCG.",
       "source": "PokeBeach",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0S2tFWXp0cjdnQlhsVV9rNzlVTjdxSExYZ051a2x2M3lqbWN6dWZDdXR3N0xjVV9wcDdEWXdEYXI4ZGVtUDFUTENzaw?oc=5",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "category": "set-reveal"
+    },
+    {
+      "id": "8a024f75a7ea",
+      "title": "Pokemon ex★ Series Set Sizes Revealed — A Return to Huge Sets?!",
+      "summary": "Read the latest PokeBeach coverage on Pokemon ex★ Series Set Sizes Revealed — A Return to Huge Sets?!.",
+      "source": "PokeBeach",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeVl1dXpUTXp2TXV4dVlIM1ZnOFFxRFJJY2VWUFI5LUtHaWRxQkNfQzE0aFR1V0tJSGU4RzJKTEpBVW9DOGZnX0tKRXBadVZYTFJISUhNOWRXeTA3TFFwQTFVU1ZyeW9RQWFQUm9fYjJLckljSUp5OFRaaUw5eHdKQkE2MUR0aDFhdERodVA2ZjIwbGZ0ZVM3TXVacHdRdnJNai00?oc=5",
       "publishedAt": "2026-11-30T08:00:00.000Z",
       "category": "set-reveal"
     },
@@ -265,15 +274,6 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSXY3RnRGT3o0SmcySm95LXdSQ3hUbHpLdlJwRFRlTklzWWNXb2VvdGYwOWw1WjVDU2RqUnFXb2syNUkyVEtlbzJJYzRxOW5RNXdiRkNULUFOWnljby02SHpYMjhXM2g1di1iTkFsbkp6d3ZZNTNGSVVjS3F6Tl9hY2kxVHZBSjFici1GR1A0WkpWaFk?oc=5",
       "publishedAt": "2026-08-22T07:00:00.000Z",
       "category": "uk-news"
-    },
-    {
-      "id": "2281b9307ce0",
-      "title": "\"Delta Reign\" TCG Set Officially Revealed for November, Full Product Lineup",
-      "summary": "Pokémon TCG: Mega Evolution—Delta Reign, headlined by Mega Rayquaza ex, has been fully revealed with its complete product lineup ahead of a November 6th release. More",
-      "source": "Total Cards UK",
-      "url": "https://totalcards.net/blogs/pokemon/delta-reign-tcg-set-officially-revealed-for-november-full-product-lineup",
-      "publishedAt": "2026-08-20T14:05:24.000Z",
-      "category": "set-reveal"
     }
   ]
 }

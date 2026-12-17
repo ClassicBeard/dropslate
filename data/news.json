@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16T17:17:12.942Z",
+    "updatedAt": "2026-12-17T00:08:41.796Z",
     "sourceName": "Drop Slate UK TCG News Feed"
   },
   "articles": [
@@ -29,7 +29,7 @@
       "summary": "Read the latest PokeBeach coverage on \"Pokemon: Wild Card\" TCG Movie to Release in Summer 2027, New Trailer Released!.",
       "source": "PokeBeach",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObjFIazUwOGF3LU1GaGN5dC0tR2d5VTRMVEIzM3hpdEhxUnppTml3dER4U25VWkVnZzN5dTJmTTduOGNxOHQ0Rkk4eFVZN0NYWUo5OGR6SGJTd29paGRISWNJM1NJU3JyUkNxckZFUG1QM0pnTnZlbmdlT3N3LWRaSnZ0VTZORWhvd2hoMW1YWTFPRmh3X2ppZjd1OFRTX2xLN0EwVjlMZDg2cy1Y?oc=5",
-      "publishedAt": "2026-12-09T10:24:58.000Z",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
       "category": "set-reveal"
     },
     {
@@ -57,6 +57,15 @@
       "source": "Polygon.com",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNVVYZVJIc2xraWFRMFotY2EtTWpjYS1YUGo4YUFFeHQ0ZDNISm1NWjlORVV4VEl0X09JWVVGZVBFLURrZFBFS0VBUzVXMWhnQVNockpmcEdWZFdlSzgxOXJ2TDFEVG1LT3o0VTZZSFpUTi1CVVk2WS0wdnVxa1hndTlicTZYUGZyalBr?oc=5",
       "publishedAt": "2026-12-02T08:00:00.000Z",
+      "category": "set-reveal"
+    },
+    {
+      "id": "9cc8840cc045",
+      "title": "How to Improve at the Pokémon TCG",
+      "summary": "Read the latest PokeBeach coverage on How to Improve at the Pokémon TCG.",
+      "source": "PokeBeach",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0S2tFWXp0cjdnQlhsVV9rNzlVTjdxSExYZ051a2x2M3lqbWN6dWZDdXR3N0xjVV9wcDdEWXdEYXI4ZGVtUDFUTENzaw?oc=5",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
       "category": "set-reveal"
     },
     {
@@ -193,15 +202,6 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM3dHMHpiMnQzZlFLcmxEck9nX1ZBeU11bXhYNEN4eVprNm9NT0s1c3hLUmdPRHZVdEZfRnhiQzU1OVNCT0xHMmRNTmtnMjdIbktja2Q2X0EtX05mV3pJS0NHTHk0SFpiUDFIUE40dVM2aWxBcERBeTZuSHVlOUNQOGpHODZJaHpVR1ZLMmlqcGJrcGxQWWc?oc=5",
       "publishedAt": "2026-10-01T07:00:00.000Z",
       "category": "uk-news"
-    },
-    {
-      "id": "d847d1306b21",
-      "title": "Carpe Diem – Seizing Opportunity in the Pokemon TCG",
-      "summary": "Read the latest PokeBeach coverage on Carpe Diem – Seizing Opportunity in the Pokemon TCG.",
-      "source": "PokeBeach",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3anRHbjB4VWRZb2ZwWnd1YmJXUkx1VUZFSnBlTXM1djRLZi1jbExuWDRuZnB3UXBpX19uR1FhS1A4Y3dFRjhQdVlKZw?oc=5",
-      "publishedAt": "2026-09-30T07:00:00.000Z",
-      "category": "set-reveal"
     },
     {
       "id": "2ceafe49bf2d",

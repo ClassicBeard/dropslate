@@ -1,17 +1,26 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-18T05:28:10.401Z",
+    "updatedAt": "2026-12-18T12:51:38.388Z",
     "sourceName": "Drop Slate UK TCG News Feed"
   },
   "articles": [
+    {
+      "id": "172f75e756fb",
+      "title": "Pokemon TCG China’s Gem Pack 8 Is Flaaffy-Themed, And It’s Incredible",
+      "summary": "Read the latest TheGamer coverage on Pokemon TCG China’s Gem Pack 8 Is Flaaffy-Themed, And It’s Incredible.",
+      "source": "TheGamer",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FMTQ0RnI1cmVUOF9zT1plb2puSHBrelNjYmcycktsUlcxcEV3dVRLY1BGc0JHNXNlZG85NFphMnJvbkpESEtxNjQtX1BZQzNnMER5MWFDMjhIRE5HOF9VWVpNeG1WcXNiQnVwcUxzbw?oc=5",
+      "publishedAt": "2026-12-18T11:36:19.000Z",
+      "category": "set-reveal"
+    },
     {
       "id": "f16cbf002448",
       "title": "Best Pokémon TCG deal: Delta Reign Elite Trainer Box drops to an all-time low price",
       "summary": "Read the latest Mashable coverage on Best Pokémon TCG deal: Delta Reign Elite Trainer Box drops to an all-time low price.",
       "source": "Mashable",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1R0UXRSQzdZQ2xndTJjY0ZKbVlVNk95cmwyX0tXc2RFZUZnQ2ZVemg4R2daS0d2V0ZubElscXBBaUlmVWF6RWI5ZFM4NkIxdV9BSXJlLWJMSXhueWZSRVU5ZmtlYkpoNlVacHlRenlYbjNaTDBGUGtLYnlUOHRGS1U5OUt2RWJTWGdkVQ?oc=5",
-      "publishedAt": "2026-12-17T12:13:18.000Z",
+      "publishedAt": "2026-12-17T18:06:07.000Z",
       "category": "set-reveal"
     },
     {
@@ -20,7 +29,7 @@
       "summary": "Read the latest Mashable coverage on Last-minute Pokémon deals: Shop 30th Celebration, Mega Forces Tins, Ascended Heroes, Lego, and more.",
       "source": "Mashable",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LX2dMMFlCSEQtdHRVU0t0ZUtvZDVGcm5BaDBtbml0QmNVQk5UZUQtX2hQWXdQcTJkU3poUXh6cHYtZnVPX1ZuUXFQby1Nak5LaTVtSjZtOTlvaFgtZ1c3Z1JXUmFhcFA5UWFNUy1HWmdWVEZZRWRYSWdydw?oc=5",
-      "publishedAt": "2026-12-17T11:04:14.000Z",
+      "publishedAt": "2026-12-17T15:43:33.000Z",
       "category": "set-reveal"
     },
     {
@@ -211,15 +220,6 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM3dHMHpiMnQzZlFLcmxEck9nX1ZBeU11bXhYNEN4eVprNm9NT0s1c3hLUmdPRHZVdEZfRnhiQzU1OVNCT0xHMmRNTmtnMjdIbktja2Q2X0EtX05mV3pJS0NHTHk0SFpiUDFIUE40dVM2aWxBcERBeTZuSHVlOUNQOGpHODZJaHpVR1ZLMmlqcGJrcGxQWWc?oc=5",
       "publishedAt": "2026-10-01T07:00:00.000Z",
       "category": "uk-news"
-    },
-    {
-      "id": "d847d1306b21",
-      "title": "Carpe Diem – Seizing Opportunity in the Pokemon TCG",
-      "summary": "Read the latest PokeBeach coverage on Carpe Diem – Seizing Opportunity in the Pokemon TCG.",
-      "source": "PokeBeach",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3anRHbjB4VWRZb2ZwWnd1YmJXUkx1VUZFSnBlTXM1djRLZi1jbExuWDRuZnB3UXBpX19uR1FhS1A4Y3dFRjhQdVlKZw?oc=5",
-      "publishedAt": "2026-09-30T07:00:00.000Z",
-      "category": "set-reveal"
     },
     {
       "id": "e178e84d7672",

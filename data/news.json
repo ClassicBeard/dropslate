@@ -1,10 +1,37 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-18T12:51:38.388Z",
+    "updatedAt": "2026-12-18T22:02:02.119Z",
     "sourceName": "Drop Slate UK TCG News Feed"
   },
   "articles": [
+    {
+      "id": "7c3dc772c707",
+      "title": "Pokémon TCG Mega Evolution Stacking Tins Revealed: Mega Gengar, Lucario and Diancie",
+      "summary": "The Mega Evolution Stacking Tins include 3 booster packs and 2 sticker sheets, releasing 6 March 2027. More",
+      "source": "Total Cards UK",
+      "url": "https://totalcards.net/blogs/pokemon/pokemon-tcg-mega-evolution-stacking-tins-revealed-mega-gengar-lucario-and-diancie",
+      "publishedAt": "2026-12-18T18:05:55.000Z",
+      "category": "set-reveal"
+    },
+    {
+      "id": "1a66f391e08f",
+      "title": "Pokémon TCG Mega Lucario Z ex Premium Collection Revealed",
+      "summary": "The Mega Lucario Z ex Premium Collection includes two promo cards, a tech sticker and 8 booster packs, expected to release on 6 March 2027. More",
+      "source": "Total Cards UK",
+      "url": "https://totalcards.net/blogs/pokemon/pokemon-tcg-mega-lucario-z-ex-premium-collection-revealed",
+      "publishedAt": "2026-12-18T18:05:47.000Z",
+      "category": "set-reveal"
+    },
+    {
+      "id": "1024667769c1",
+      "title": "“Gem Pack Vol 8” to Release in China Featuring Exclusive Flaaffy!",
+      "summary": "Read the latest PokeBeach coverage on “Gem Pack Vol 8” to Release in China Featuring Exclusive Flaaffy!.",
+      "source": "PokeBeach",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMXVYRGNNS1RyYXh3dU9XdUpHNy1UT1daNVRETnRJZUNuMVVMQzl5ZEFqWW5yWWZxekZmbjRsSHF1Y3RlSC0zb3JmZHZOSjBNSmhWZVkwZDVYZGZBOUNkb1JfZ2FKNWVBbGVrdDV1RDNkZHBUaWR3MG03N3FqYzYwczRZN3ozazNmZGk0bzFZRmFJdnl1NVFtOEVWXzk?oc=5",
+      "publishedAt": "2026-12-18T17:51:46.000Z",
+      "category": "set-reveal"
+    },
     {
       "id": "172f75e756fb",
       "title": "Pokemon TCG China’s Gem Pack 8 Is Flaaffy-Themed, And It’s Incredible",
@@ -20,16 +47,7 @@
       "summary": "Read the latest Mashable coverage on Best Pokémon TCG deal: Delta Reign Elite Trainer Box drops to an all-time low price.",
       "source": "Mashable",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1R0UXRSQzdZQ2xndTJjY0ZKbVlVNk95cmwyX0tXc2RFZUZnQ2ZVemg4R2daS0d2V0ZubElscXBBaUlmVWF6RWI5ZFM4NkIxdV9BSXJlLWJMSXhueWZSRVU5ZmtlYkpoNlVacHlRenlYbjNaTDBGUGtLYnlUOHRGS1U5OUt2RWJTWGdkVQ?oc=5",
-      "publishedAt": "2026-12-17T18:06:07.000Z",
-      "category": "set-reveal"
-    },
-    {
-      "id": "fa9da322eccd",
-      "title": "Last-minute Pokémon deals: Shop 30th Celebration, Mega Forces Tins, Ascended Heroes, Lego, and more",
-      "summary": "Read the latest Mashable coverage on Last-minute Pokémon deals: Shop 30th Celebration, Mega Forces Tins, Ascended Heroes, Lego, and more.",
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LX2dMMFlCSEQtdHRVU0t0ZUtvZDVGcm5BaDBtbml0QmNVQk5UZUQtX2hQWXdQcTJkU3poUXh6cHYtZnVPX1ZuUXFQby1Nak5LaTVtSjZtOTlvaFgtZ1c3Z1JXUmFhcFA5UWFNUy1HWmdWVEZZRWRYSWdydw?oc=5",
-      "publishedAt": "2026-12-17T15:43:33.000Z",
+      "publishedAt": "2026-12-18T10:37:56.000Z",
       "category": "set-reveal"
     },
     {
@@ -48,15 +66,6 @@
       "source": "Mashable",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSGlUWVVnU0J4N0xsU0N6M2gxNGFLTWpBWWhTU2s3VW9YUW9zeU5ETnVrS2d4UkpvZ1o1ZGIxOEgxWVV5SDJ5Z2FXcmVjejdCSFlzYjBCWU10MHI3MGR4MGxsTDR2NmM3ODBPZmpISF8xaG5IT0tlTG1va0NfUmFXSHlmU3JyTXQ2dXc?oc=5",
       "publishedAt": "2026-12-14T12:07:18.000Z",
-      "category": "set-reveal"
-    },
-    {
-      "id": "eff953724519",
-      "title": "\"Pokemon: Wild Card\" TCG Movie to Release in Summer 2027, New Trailer Released!",
-      "summary": "Read the latest PokeBeach coverage on \"Pokemon: Wild Card\" TCG Movie to Release in Summer 2027, New Trailer Released!.",
-      "source": "PokeBeach",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObjFIazUwOGF3LU1GaGN5dC0tR2d5VTRMVEIzM3hpdEhxUnppTml3dER4U25VWkVnZzN5dTJmTTduOGNxOHQ0Rkk4eFVZN0NYWUo5OGR6SGJTd29paGRISWNJM1NJU3JyUkNxckZFUG1QM0pnTnZlbmdlT3N3LWRaSnZ0VTZORWhvd2hoMW1YWTFPRmh3X2ppZjd1OFRTX2xLN0EwVjlMZDg2cy1Y?oc=5",
-      "publishedAt": "2026-12-08T08:00:00.000Z",
       "category": "set-reveal"
     },
     {
@@ -83,15 +92,6 @@
       "summary": "Read the latest PokeBeach coverage on How to Improve at the Pokémon TCG.",
       "source": "PokeBeach",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0S2tFWXp0cjdnQlhsVV9rNzlVTjdxSExYZ051a2x2M3lqbWN6dWZDdXR3N0xjVV9wcDdEWXdEYXI4ZGVtUDFUTENzaw?oc=5",
-      "publishedAt": "2026-11-30T08:00:00.000Z",
-      "category": "set-reveal"
-    },
-    {
-      "id": "8a024f75a7ea",
-      "title": "Pokemon ex★ Series Set Sizes Revealed — A Return to Huge Sets?!",
-      "summary": "Read the latest PokeBeach coverage on Pokemon ex★ Series Set Sizes Revealed — A Return to Huge Sets?!.",
-      "source": "PokeBeach",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeVl1dXpUTXp2TXV4dVlIM1ZnOFFxRFJJY2VWUFI5LUtHaWRxQkNfQzE0aFR1V0tJSGU4RzJKTEpBVW9DOGZnX0tKRXBadVZYTFJISUhNOWRXeTA3TFFwQTFVU1ZyeW9RQWFQUm9fYjJLckljSUp5OFRaaUw5eHdKQkE2MUR0aDFhdERodVA2ZjIwbGZ0ZVM3TXVacHdRdnJNai00?oc=5",
       "publishedAt": "2026-11-30T08:00:00.000Z",
       "category": "set-reveal"
     },

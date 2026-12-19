@@ -1,10 +1,19 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-18T22:02:02.119Z",
+    "updatedAt": "2026-12-19T05:17:25.923Z",
     "sourceName": "Drop Slate UK TCG News Feed"
   },
   "articles": [
+    {
+      "id": "1024667769c1",
+      "title": "“Gem Pack Vol 8” to Release in China Featuring Exclusive Flaaffy!",
+      "summary": "Read the latest PokeBeach coverage on “Gem Pack Vol 8” to Release in China Featuring Exclusive Flaaffy!.",
+      "source": "PokeBeach",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMXVYRGNNS1RyYXh3dU9XdUpHNy1UT1daNVRETnRJZUNuMVVMQzl5ZEFqWW5yWWZxekZmbjRsSHF1Y3RlSC0zb3JmZHZOSjBNSmhWZVkwZDVYZGZBOUNkb1JfZ2FKNWVBbGVrdDV1RDNkZHBUaWR3MG03N3FqYzYwczRZN3ozazNmZGk0bzFZRmFJdnl1NVFtOEVWXzk?oc=5",
+      "publishedAt": "2026-12-18T19:27:45.000Z",
+      "category": "set-reveal"
+    },
     {
       "id": "7c3dc772c707",
       "title": "Pokémon TCG Mega Evolution Stacking Tins Revealed: Mega Gengar, Lucario and Diancie",
@@ -21,15 +30,6 @@
       "source": "Total Cards UK",
       "url": "https://totalcards.net/blogs/pokemon/pokemon-tcg-mega-lucario-z-ex-premium-collection-revealed",
       "publishedAt": "2026-12-18T18:05:47.000Z",
-      "category": "set-reveal"
-    },
-    {
-      "id": "1024667769c1",
-      "title": "“Gem Pack Vol 8” to Release in China Featuring Exclusive Flaaffy!",
-      "summary": "Read the latest PokeBeach coverage on “Gem Pack Vol 8” to Release in China Featuring Exclusive Flaaffy!.",
-      "source": "PokeBeach",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMXVYRGNNS1RyYXh3dU9XdUpHNy1UT1daNVRETnRJZUNuMVVMQzl5ZEFqWW5yWWZxekZmbjRsSHF1Y3RlSC0zb3JmZHZOSjBNSmhWZVkwZDVYZGZBOUNkb1JfZ2FKNWVBbGVrdDV1RDNkZHBUaWR3MG03N3FqYzYwczRZN3ozazNmZGk0bzFZRmFJdnl1NVFtOEVWXzk?oc=5",
-      "publishedAt": "2026-12-18T17:51:46.000Z",
       "category": "set-reveal"
     },
     {
@@ -57,15 +57,6 @@
       "source": "PokeBeach",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbEkxYUVTMjVudW5DQkJDNHAydHJJX3cwbUpIWEwxZGhUUXZiT2w5a1JFbjNvU0lLWDhlUlJ3RW1wUExoQ0NhdEVQSTB6alg2WTA0cm5Hbk9sRnNxYWpCWXF4OVdfV1FpVzFOalBkWlJHRVpFWE1vX2NDYXExU3ZQNm0zaDQ5WE5WMWNGYW14a09KUnFxRHE3MTNmQQ?oc=5",
       "publishedAt": "2026-12-16T09:34:45.000Z",
-      "category": "set-reveal"
-    },
-    {
-      "id": "6fd47b57c42c",
-      "title": "Best Pokémon TCG Deal: Prismatic Evolutions Elite Trainer Box is well under market price",
-      "summary": "Read the latest Mashable coverage on Best Pokémon TCG Deal: Prismatic Evolutions Elite Trainer Box is well under market price.",
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSGlUWVVnU0J4N0xsU0N6M2gxNGFLTWpBWWhTU2s3VW9YUW9zeU5ETnVrS2d4UkpvZ1o1ZGIxOEgxWVV5SDJ5Z2FXcmVjejdCSFlzYjBCWU10MHI3MGR4MGxsTDR2NmM3ODBPZmpISF8xaG5IT0tlTG1va0NfUmFXSHlmU3JyTXQ2dXc?oc=5",
-      "publishedAt": "2026-12-14T12:07:18.000Z",
       "category": "set-reveal"
     },
     {
@@ -220,6 +211,15 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM3dHMHpiMnQzZlFLcmxEck9nX1ZBeU11bXhYNEN4eVprNm9NT0s1c3hLUmdPRHZVdEZfRnhiQzU1OVNCT0xHMmRNTmtnMjdIbktja2Q2X0EtX05mV3pJS0NHTHk0SFpiUDFIUE40dVM2aWxBcERBeTZuSHVlOUNQOGpHODZJaHpVR1ZLMmlqcGJrcGxQWWc?oc=5",
       "publishedAt": "2026-10-01T07:00:00.000Z",
       "category": "uk-news"
+    },
+    {
+      "id": "d847d1306b21",
+      "title": "Carpe Diem – Seizing Opportunity in the Pokemon TCG",
+      "summary": "Read the latest PokeBeach coverage on Carpe Diem – Seizing Opportunity in the Pokemon TCG.",
+      "source": "PokeBeach",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3anRHbjB4VWRZb2ZwWnd1YmJXUkx1VUZFSnBlTXM1djRLZi1jbExuWDRuZnB3UXBpX19uR1FhS1A4Y3dFRjhQdVlKZw?oc=5",
+      "publishedAt": "2026-09-30T07:00:00.000Z",
+      "category": "set-reveal"
     },
     {
       "id": "e178e84d7672",

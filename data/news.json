@@ -1,10 +1,28 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-19T12:16:03.789Z",
+    "updatedAt": "2026-12-19T21:23:00.451Z",
     "sourceName": "Drop Slate UK TCG News Feed"
   },
   "articles": [
+    {
+      "id": "235a7012be64",
+      "title": "Pokémon TCG 2027 New Year Gift Box Revealed",
+      "summary": "The Pokémon 2027 New Year Gift Box includes 3 Gem Pack Vol. 8 packs, 2 Soaring Above the Rest packs, a fridge magnet and 3 window clings, releasing in China on 15 January 2027.…",
+      "source": "Total Cards UK",
+      "url": "https://totalcards.net/blogs/pokemon/pokemon-tcg-2027-new-year-gift-box-revealed",
+      "publishedAt": "2026-12-19T12:22:48.000Z",
+      "category": "set-reveal"
+    },
+    {
+      "id": "ccb5e39dece8",
+      "title": "The best last-minute Pokémon deals: 30th Celebration, Mega Forces Tins, Ascended Heroes, Lego, and more",
+      "summary": "Read the latest Mashable coverage on The best last-minute Pokémon deals: 30th Celebration, Mega Forces Tins, Ascended Heroes, Lego, and more.",
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPODFxY2JQWTIxM0dhc1NKYmR6NFF2TXAwZk1WWXdkSkx4TFJzRmFjMUlGdkRXNE8yektqTjB3V0k5aUlFRGM0UXl0UDktczFJaDlwYmdJLS1WdXRrNC1lb2Naajh6TGotblA0dFZiX1lmQkFkellEdm9kdzNUcnhMZnJrZExvMkRNb0FscFIwaEdocUNQeVlldA?oc=5",
+      "publishedAt": "2026-12-19T11:31:26.000Z",
+      "category": "set-reveal"
+    },
     {
       "id": "a9da81bf0e15",
       "title": "Pokémon TCG Gem Pack Vol. 8 Revealed: New Flaaffy Illustration Rare",
@@ -231,15 +249,6 @@
       "category": "uk-news"
     },
     {
-      "id": "d847d1306b21",
-      "title": "Carpe Diem – Seizing Opportunity in the Pokemon TCG",
-      "summary": "Read the latest PokeBeach coverage on Carpe Diem – Seizing Opportunity in the Pokemon TCG.",
-      "source": "PokeBeach",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3anRHbjB4VWRZb2ZwWnd1YmJXUkx1VUZFSnBlTXM1djRLZi1jbExuWDRuZnB3UXBpX19uR1FhS1A4Y3dFRjhQdVlKZw?oc=5",
-      "publishedAt": "2026-09-30T07:00:00.000Z",
-      "category": "set-reveal"
-    },
-    {
       "id": "e178e84d7672",
       "title": "McDonald's x Pokémon TCG collab: Release date speculation and what to expect",
       "summary": "Read the latest Radio Times coverage on McDonald's x Pokémon TCG collab: Release date speculation and what to expect.",
@@ -265,15 +274,6 @@
       "url": "https://totalcards.net/blogs/pokemon/pokemon-30th-celebration-full-card-list-every-card-from-the-japanese-set-m6a-revealed",
       "publishedAt": "2026-09-09T11:27:52.000Z",
       "category": "asia"
-    },
-    {
-      "id": "2c4092c1a837",
-      "title": "Check Out Every Pokémon TCG Product Release in September 2026",
-      "summary": "Read the latest Pokemon.com coverage on Check Out Every Pokémon TCG Product Release in September 2026.",
-      "source": "Pokemon.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLXJ4Ny1mWDBzWllncHlaaVdoRnh3RmNFX0FjWGtRTkp2MlZWbjBGMVNxRHVOWlU0TnB5RU1zXzJRNFUxay1NUXNFblk2YjhvMTZlN3A2RGZjbXFobGtUdUtvMUQ2RVRmVUJKUUdZdldsV3hPVXd3djJZckxXMC1MYmdXWkZWcVJjZC1tUTlPUEtZNVZwamZXZg?oc=5",
-      "publishedAt": "2026-09-01T07:00:00.000Z",
-      "category": "uk-news"
     }
   ]
 }

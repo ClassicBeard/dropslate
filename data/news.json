@@ -1,10 +1,28 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-19T05:17:25.923Z",
+    "updatedAt": "2026-12-19T12:16:03.789Z",
     "sourceName": "Drop Slate UK TCG News Feed"
   },
   "articles": [
+    {
+      "id": "a9da81bf0e15",
+      "title": "Pokémon TCG Gem Pack Vol. 8 Revealed: New Flaaffy Illustration Rare",
+      "summary": "Pokémon Gem Pack Vol. 8 includes 4 foil cards per pack and a brand new Flaaffy illustration rare, releasing in China on 15 January 2027. More",
+      "source": "Total Cards UK",
+      "url": "https://totalcards.net/blogs/pokemon/pokemon-tcg-gem-pack-vol-8-revealed-new-flaaffy-illustration-rare",
+      "publishedAt": "2026-12-19T11:13:44.000Z",
+      "category": "set-reveal"
+    },
+    {
+      "id": "afde3ccc4953",
+      "title": "Destined Rivals ETB Restock Drops at Low Price on Amazon",
+      "summary": "Read the latest Joseph Writer Anderson coverage on Destined Rivals ETB Restock Drops at Low Price on Amazon.",
+      "source": "Joseph Writer Anderson",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNWp5X2J6TEVrcFYtSHVPLWhlSVp5Y05pMnFxWFlJOVh6aERVWUtYYjBkd2tubjlVbkt3cVo3dlhDQXA0WHlXQ09YczVIb2FsZlNuODFDS0hBcWR3WFdGV01zQVBRMmhrSjYxaEpLa0dDNVJkN0txRElnbkpfRHNzRmozMk9UTVkzNjA3WE5sOEN3QUVTRWpMc1QtN1g1OTRnTWdv?oc=5",
+      "publishedAt": "2026-12-19T08:28:46.000Z",
+      "category": "set-reveal"
+    },
     {
       "id": "1024667769c1",
       "title": "“Gem Pack Vol 8” to Release in China Featuring Exclusive Flaaffy!",
@@ -57,6 +75,15 @@
       "source": "PokeBeach",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbEkxYUVTMjVudW5DQkJDNHAydHJJX3cwbUpIWEwxZGhUUXZiT2w5a1JFbjNvU0lLWDhlUlJ3RW1wUExoQ0NhdEVQSTB6alg2WTA0cm5Hbk9sRnNxYWpCWXF4OVdfV1FpVzFOalBkWlJHRVpFWE1vX2NDYXExU3ZQNm0zaDQ5WE5WMWNGYW14a09KUnFxRHE3MTNmQQ?oc=5",
       "publishedAt": "2026-12-16T09:34:45.000Z",
+      "category": "set-reveal"
+    },
+    {
+      "id": "6fd47b57c42c",
+      "title": "Best Pokémon TCG Deal: Prismatic Evolutions Elite Trainer Box is well under market price",
+      "summary": "Read the latest Mashable coverage on Best Pokémon TCG Deal: Prismatic Evolutions Elite Trainer Box is well under market price.",
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSGlUWVVnU0J4N0xsU0N6M2gxNGFLTWpBWWhTU2s3VW9YUW9zeU5ETnVrS2d4UkpvZ1o1ZGIxOEgxWVV5SDJ5Z2FXcmVjejdCSFlzYjBCWU10MHI3MGR4MGxsTDR2NmM3ODBPZmpISF8xaG5IT0tlTG1va0NfUmFXSHlmU3JyTXQ2dXc?oc=5",
+      "publishedAt": "2026-12-14T12:07:18.000Z",
       "category": "set-reveal"
     },
     {
@@ -168,15 +195,6 @@
       "category": "set-reveal"
     },
     {
-      "id": "fc1d0ccfd218",
-      "title": "\"Magma Heartbeat,\" \"Lightning Impact,\" \"Aurora Ripples\" Trademarks Filed for the Pokemon TCG!",
-      "summary": "Read the latest PokeBeach coverage on \"Magma Heartbeat,\" \"Lightning Impact,\" \"Aurora Ripples\" Trademarks Filed for the Pokemon TCG!.",
-      "source": "PokeBeach",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUmtBSW5HLUdNOElJRjQyZXJTaFNwTFRWbXRSVmZCeG1GdGZfUDJEVUp5YTNaLVlQR1o3V05KT0gzSDNPZFlfLXROTDdaQVE2VnhkUXJGVHpKXzQxcVlYNDlvb3JtTVpyZzNmRlhLQ01GV2hLbkhZVnlWWDlhcTRfOVRhN0YtOVJiRFpXeUlLbDJTaXZOMFkwc3E4ak1nZ2tFcWRZeGs4M25LSVdBWlZMN0ZaejNoT0w4c0E?oc=5",
-      "publishedAt": "2026-10-28T07:00:00.000Z",
-      "category": "set-reveal"
-    },
-    {
       "id": "369b5a1710ea",
       "title": "Pokémon TCG: Mega Evolution—Delta Reign Product Showcase",
       "summary": "Read the latest Pokemon.com coverage on Pokémon TCG: Mega Evolution—Delta Reign Product Showcase.",
@@ -255,24 +273,6 @@
       "source": "Pokemon.com",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLXJ4Ny1mWDBzWllncHlaaVdoRnh3RmNFX0FjWGtRTkp2MlZWbjBGMVNxRHVOWlU0TnB5RU1zXzJRNFUxay1NUXNFblk2YjhvMTZlN3A2RGZjbXFobGtUdUtvMUQ2RVRmVUJKUUdZdldsV3hPVXd3djJZckxXMC1MYmdXWkZWcVJjZC1tUTlPUEtZNVZwamZXZg?oc=5",
       "publishedAt": "2026-09-01T07:00:00.000Z",
-      "category": "uk-news"
-    },
-    {
-      "id": "95804705d0e1",
-      "title": "Mega Lucario Z ex, Sigilyph ex and New Mega Attack Rares Teased for \"Aura Seeker\" and \"MEGA x MEGA Parade\"",
-      "summary": "Pokemon has teased Mega Lucario Z ex and Sigilyph ex from November's Aura Seeker, plus a new wave of comic-style Mega Attack Rares expected in February's MEGA x MEGA Parade High…",
-      "source": "Total Cards UK",
-      "url": "https://totalcards.net/blogs/pokemon/mega-lucario-z-ex-sigilyph-ex-and-new-mega-attack-rares-teased-for-aura-seeker-and-mega-x-mega-parade",
-      "publishedAt": "2026-08-31T09:06:09.000Z",
-      "category": "uk-news"
-    },
-    {
-      "id": "06ca44e5937e",
-      "title": "Help Team Rocket’s Supporters Hack into Pokémon TCG Pocket",
-      "summary": "Read the latest Pokemon.com coverage on Help Team Rocket’s Supporters Hack into Pokémon TCG Pocket.",
-      "source": "Pokemon.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSXY3RnRGT3o0SmcySm95LXdSQ3hUbHpLdlJwRFRlTklzWWNXb2VvdGYwOWw1WjVDU2RqUnFXb2syNUkyVEtlbzJJYzRxOW5RNXdiRkNULUFOWnljby02SHpYMjhXM2g1di1iTkFsbkp6d3ZZNTNGSVVjS3F6Tl9hY2kxVHZBSjFici1GR1A0WkpWaFk?oc=5",
-      "publishedAt": "2026-08-22T07:00:00.000Z",
       "category": "uk-news"
     }
   ]

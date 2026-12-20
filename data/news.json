@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-19T21:23:00.451Z",
+    "updatedAt": "2026-12-20T05:07:22.031Z",
     "sourceName": "Drop Slate UK TCG News Feed"
   },
   "articles": [
@@ -93,15 +93,6 @@
       "source": "PokeBeach",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbEkxYUVTMjVudW5DQkJDNHAydHJJX3cwbUpIWEwxZGhUUXZiT2w5a1JFbjNvU0lLWDhlUlJ3RW1wUExoQ0NhdEVQSTB6alg2WTA0cm5Hbk9sRnNxYWpCWXF4OVdfV1FpVzFOalBkWlJHRVpFWE1vX2NDYXExU3ZQNm0zaDQ5WE5WMWNGYW14a09KUnFxRHE3MTNmQQ?oc=5",
       "publishedAt": "2026-12-16T09:34:45.000Z",
-      "category": "set-reveal"
-    },
-    {
-      "id": "6fd47b57c42c",
-      "title": "Best Pokémon TCG Deal: Prismatic Evolutions Elite Trainer Box is well under market price",
-      "summary": "Read the latest Mashable coverage on Best Pokémon TCG Deal: Prismatic Evolutions Elite Trainer Box is well under market price.",
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSGlUWVVnU0J4N0xsU0N6M2gxNGFLTWpBWWhTU2s3VW9YUW9zeU5ETnVrS2d4UkpvZ1o1ZGIxOEgxWVV5SDJ5Z2FXcmVjejdCSFlzYjBCWU10MHI3MGR4MGxsTDR2NmM3ODBPZmpISF8xaG5IT0tlTG1va0NfUmFXSHlmU3JyTXQ2dXc?oc=5",
-      "publishedAt": "2026-12-14T12:07:18.000Z",
       "category": "set-reveal"
     },
     {
@@ -274,6 +265,15 @@
       "url": "https://totalcards.net/blogs/pokemon/pokemon-30th-celebration-full-card-list-every-card-from-the-japanese-set-m6a-revealed",
       "publishedAt": "2026-09-09T11:27:52.000Z",
       "category": "asia"
+    },
+    {
+      "id": "2c4092c1a837",
+      "title": "Check Out Every Pokémon TCG Product Release in September 2026",
+      "summary": "Read the latest Pokemon.com coverage on Check Out Every Pokémon TCG Product Release in September 2026.",
+      "source": "Pokemon.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLXJ4Ny1mWDBzWllncHlaaVdoRnh3RmNFX0FjWGtRTkp2MlZWbjBGMVNxRHVOWlU0TnB5RU1zXzJRNFUxay1NUXNFblk2YjhvMTZlN3A2RGZjbXFobGtUdUtvMUQ2RVRmVUJKUUdZdldsV3hPVXd3djJZckxXMC1MYmdXWkZWcVJjZC1tUTlPUEtZNVZwamZXZg?oc=5",
+      "publishedAt": "2026-09-01T07:00:00.000Z",
+      "category": "uk-news"
     }
   ]
 }

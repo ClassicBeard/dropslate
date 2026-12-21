@@ -1,19 +1,10 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-20T21:39:36.707Z",
+    "updatedAt": "2026-12-21T05:45:34.450Z",
     "sourceName": "Drop Slate UK TCG News Feed"
   },
   "articles": [
-    {
-      "id": "85f004ce18e6",
-      "title": "The best last-minute deals on Pokémon: 30th Celebration, Mega Forces Tins, Ascended Heroes, Lego, and more",
-      "summary": "Read the latest Mashable coverage on The best last-minute deals on Pokémon: 30th Celebration, Mega Forces Tins, Ascended Heroes, Lego, and more.",
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdzYwb2M4V0hNSW52TjVvdzY3alJqLVhQWDMwZ0V6NTM2VThIS1pxN0lVb1lVRS0zTnZaX2RIUEs2ZTBBdGRkVjJVa2V4V3AxSkxXM0RZeTNIZnRiOWJkdm5FVE0tcWw3MDVDem5DVTFCQ3R0MGRJbHJ5M0R3Q1dybWEwaHctbU15cm9zdXdoRUhETTRUeEVLUXBhbmNIQQ?oc=5",
-      "publishedAt": "2026-12-20T09:20:18.000Z",
-      "category": "set-reveal"
-    },
     {
       "id": "235a7012be64",
       "title": "Pokémon TCG 2027 New Year Gift Box Revealed",
@@ -247,6 +238,15 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM3dHMHpiMnQzZlFLcmxEck9nX1ZBeU11bXhYNEN4eVprNm9NT0s1c3hLUmdPRHZVdEZfRnhiQzU1OVNCT0xHMmRNTmtnMjdIbktja2Q2X0EtX05mV3pJS0NHTHk0SFpiUDFIUE40dVM2aWxBcERBeTZuSHVlOUNQOGpHODZJaHpVR1ZLMmlqcGJrcGxQWWc?oc=5",
       "publishedAt": "2026-10-01T07:00:00.000Z",
       "category": "uk-news"
+    },
+    {
+      "id": "d847d1306b21",
+      "title": "Carpe Diem – Seizing Opportunity in the Pokemon TCG",
+      "summary": "Read the latest PokeBeach coverage on Carpe Diem – Seizing Opportunity in the Pokemon TCG.",
+      "source": "PokeBeach",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3anRHbjB4VWRZb2ZwWnd1YmJXUkx1VUZFSnBlTXM1djRLZi1jbExuWDRuZnB3UXBpX19uR1FhS1A4Y3dFRjhQdVlKZw?oc=5",
+      "publishedAt": "2026-09-30T07:00:00.000Z",
+      "category": "set-reveal"
     },
     {
       "id": "e178e84d7672",

@@ -1,37 +1,10 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T14:08:09.488Z",
+    "updatedAt": "2026-12-22T23:11:03.196Z",
     "sourceName": "Drop Slate UK TCG News Feed"
   },
   "articles": [
-    {
-      "id": "6fd47b57c42c",
-      "title": "Best Pokémon TCG Deal: Prismatic Evolutions Elite Trainer Box is well under market price",
-      "summary": "Read the latest Mashable coverage on Best Pokémon TCG Deal: Prismatic Evolutions Elite Trainer Box is well under market price.",
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSGlUWVVnU0J4N0xsU0N6M2gxNGFLTWpBWWhTU2s3VW9YUW9zeU5ETnVrS2d4UkpvZ1o1ZGIxOEgxWVV5SDJ5Z2FXcmVjejdCSFlzYjBCWU10MHI3MGR4MGxsTDR2NmM3ODBPZmpISF8xaG5IT0tlTG1va0NfUmFXSHlmU3JyTXQ2dXc?oc=5",
-      "publishedAt": "2026-12-21T21:58:01.000Z",
-      "category": "set-reveal"
-    },
-    {
-      "id": "f16cbf002448",
-      "title": "Best Pokémon TCG deal: Delta Reign Elite Trainer Box drops to an all-time low price",
-      "summary": "Read the latest Mashable coverage on Best Pokémon TCG deal: Delta Reign Elite Trainer Box drops to an all-time low price.",
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1R0UXRSQzdZQ2xndTJjY0ZKbVlVNk95cmwyX0tXc2RFZUZnQ2ZVemg4R2daS0d2V0ZubElscXBBaUlmVWF6RWI5ZFM4NkIxdV9BSXJlLWJMSXhueWZSRVU5ZmtlYkpoNlVacHlRenlYbjNaTDBGUGtLYnlUOHRGS1U5OUt2RWJTWGdkVQ?oc=5",
-      "publishedAt": "2026-12-21T19:07:13.000Z",
-      "category": "set-reveal"
-    },
-    {
-      "id": "436b000bc66a",
-      "title": "China’s Pokemon Tcg Is Getting The Best Flaaffy Card Ever, And It’s Exclusive",
-      "summary": "Read the latest IMDb coverage on China’s Pokemon Tcg Is Getting The Best Flaaffy Card Ever, And It’s Exclusive.",
-      "source": "IMDb",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fTWRQWTBkSnJRcVBmRFdubDJzdE83UmU0T1FqYnR3c09ab2RGakd1dFNKTGNoMHBxWE80WEd2WU51Sk1fUWVHQVhtMmRSTFd4eERBYXNrX1BuaURrR0tGazV6Qll1bDg?oc=5",
-      "publishedAt": "2026-12-21T12:03:43.000Z",
-      "category": "set-reveal"
-    },
     {
       "id": "235a7012be64",
       "title": "Pokémon TCG 2027 New Year Gift Box Revealed",
@@ -48,15 +21,6 @@
       "source": "Total Cards UK",
       "url": "https://totalcards.net/blogs/pokemon/pokemon-tcg-gem-pack-vol-8-revealed-new-flaaffy-illustration-rare",
       "publishedAt": "2026-12-19T11:13:44.000Z",
-      "category": "set-reveal"
-    },
-    {
-      "id": "1024667769c1",
-      "title": "“Gem Pack Vol 8” to Release in China Featuring Exclusive Flaaffy!",
-      "summary": "Read the latest PokeBeach coverage on “Gem Pack Vol 8” to Release in China Featuring Exclusive Flaaffy!.",
-      "source": "PokeBeach",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMXVYRGNNS1RyYXh3dU9XdUpHNy1UT1daNVRETnRJZUNuMVVMQzl5ZEFqWW5yWWZxekZmbjRsSHF1Y3RlSC0zb3JmZHZOSjBNSmhWZVkwZDVYZGZBOUNkb1JfZ2FKNWVBbGVrdDV1RDNkZHBUaWR3MG03N3FqYzYwczRZN3ozazNmZGk0bzFZRmFJdnl1NVFtOEVWXzk?oc=5",
-      "publishedAt": "2026-12-18T19:27:45.000Z",
       "category": "set-reveal"
     },
     {
@@ -78,48 +42,12 @@
       "category": "set-reveal"
     },
     {
-      "id": "172f75e756fb",
-      "title": "Pokemon TCG China’s Gem Pack 8 Is Flaaffy-Themed, And It’s Incredible",
-      "summary": "Read the latest TheGamer coverage on Pokemon TCG China’s Gem Pack 8 Is Flaaffy-Themed, And It’s Incredible.",
-      "source": "TheGamer",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FMTQ0RnI1cmVUOF9zT1plb2puSHBrelNjYmcycktsUlcxcEV3dVRLY1BGc0JHNXNlZG85NFphMnJvbkpESEtxNjQtX1BZQzNnMER5MWFDMjhIRE5HOF9VWVpNeG1WcXNiQnVwcUxzbw?oc=5",
-      "publishedAt": "2026-12-18T11:36:19.000Z",
-      "category": "set-reveal"
-    },
-    {
-      "id": "e0171a1e81a5",
-      "title": "\"Legend of the Silver Ocean\" All 132 Cards Revealed from \"Pocket!\"",
-      "summary": "Read the latest PokeBeach coverage on \"Legend of the Silver Ocean\" All 132 Cards Revealed from \"Pocket!\".",
-      "source": "PokeBeach",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbEkxYUVTMjVudW5DQkJDNHAydHJJX3cwbUpIWEwxZGhUUXZiT2w5a1JFbjNvU0lLWDhlUlJ3RW1wUExoQ0NhdEVQSTB6alg2WTA0cm5Hbk9sRnNxYWpCWXF4OVdfV1FpVzFOalBkWlJHRVpFWE1vX2NDYXExU3ZQNm0zaDQ5WE5WMWNGYW14a09KUnFxRHE3MTNmQQ?oc=5",
-      "publishedAt": "2026-12-16T09:34:45.000Z",
-      "category": "set-reveal"
-    },
-    {
       "id": "f646d4edcc58",
       "title": "Pokémon TCG Pocket: Legend of the Silver Ocean Expansion Coming Soon",
       "summary": "Read the latest Pokemon.com coverage on Pokémon TCG Pocket: Legend of the Silver Ocean Expansion Coming Soon.",
       "source": "Pokemon.com",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORmc0ZmJyRmw4Q1ZDRjVkLVJZbE5vUVdvbzI4cmdGWmh0SjBKdFJfSWJLOFN0aGplSDZMYlB0SEdqSEJWY0ZHMXlILW53bGhKQUhqN3Y3aHV3RjZxdjJyRXUwZWcxMGtJaHFmdXNJaGF1RzFoSFdHWV9pNk9CTDhuV0RiOGV4NzhyenlGNHFvLTRxaWtUWVBKWU1femJMTXIt?oc=5",
       "publishedAt": "2026-12-02T08:00:00.000Z",
-      "category": "set-reveal"
-    },
-    {
-      "id": "c863cc65d7fc",
-      "title": "Pokémon TCG Pocket’s New Set Officially Reveals Return of Beloved Legendary",
-      "summary": "Read the latest Polygon.com coverage on Pokémon TCG Pocket’s New Set Officially Reveals Return of Beloved Legendary.",
-      "source": "Polygon.com",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNVVYZVJIc2xraWFRMFotY2EtTWpjYS1YUGo4YUFFeHQ0ZDNISm1NWjlORVV4VEl0X09JWVVGZVBFLURrZFBFS0VBUzVXMWhnQVNockpmcEdWZFdlSzgxOXJ2TDFEVG1LT3o0VTZZSFpUTi1CVVk2WS0wdnVxa1hndTlicTZYUGZyalBr?oc=5",
-      "publishedAt": "2026-12-02T08:00:00.000Z",
-      "category": "set-reveal"
-    },
-    {
-      "id": "9cc8840cc045",
-      "title": "How to Improve at the Pokémon TCG",
-      "summary": "Read the latest PokeBeach coverage on How to Improve at the Pokémon TCG.",
-      "source": "PokeBeach",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0S2tFWXp0cjdnQlhsVV9rNzlVTjdxSExYZ051a2x2M3lqbWN6dWZDdXR3N0xjVV9wcDdEWXdEYXI4ZGVtUDFUTENzaw?oc=5",
-      "publishedAt": "2026-11-30T08:00:00.000Z",
       "category": "set-reveal"
     },
     {
@@ -222,15 +150,6 @@
       "category": "set-reveal"
     },
     {
-      "id": "36a9f32596c9",
-      "title": "\"Flowing Fists\" Pokemon TCG Set to Release in February Starring Mega Lucario Z ex!",
-      "summary": "Read the latest PokeBeach coverage on \"Flowing Fists\" Pokemon TCG Set to Release in February Starring Mega Lucario Z ex!.",
-      "source": "PokeBeach",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObjdQQWlUbFhTWmx1WjhWUnhMVGtMbGt3TFNFNnczelAtbjZ0YlNYVFp0b1dkS3Bzck5sUFhodnNRaXFoanQxaWtPbmktUmhyRUs4NWkydkVuU1g2YzRxdTAybGo5dndlc2FEdEJxZllUSXRMdVV4eWJpaU1Mb1J1V3NIcFF2anowd00zajVURi1Fa01xU3lEU0Y2SW9hTE5OYjZuRTNSdjBvU2twbU1USTEwRQ?oc=5",
-      "publishedAt": "2026-10-20T07:00:00.000Z",
-      "category": "set-reveal"
-    },
-    {
       "id": "677922666787",
       "title": "Check Out Every Pokémon TCG Product Release in October 2026",
       "summary": "Read the latest Pokemon.com coverage on Check Out Every Pokémon TCG Product Release in October 2026.",
@@ -238,15 +157,6 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM3dHMHpiMnQzZlFLcmxEck9nX1ZBeU11bXhYNEN4eVprNm9NT0s1c3hLUmdPRHZVdEZfRnhiQzU1OVNCT0xHMmRNTmtnMjdIbktja2Q2X0EtX05mV3pJS0NHTHk0SFpiUDFIUE40dVM2aWxBcERBeTZuSHVlOUNQOGpHODZJaHpVR1ZLMmlqcGJrcGxQWWc?oc=5",
       "publishedAt": "2026-10-01T07:00:00.000Z",
       "category": "uk-news"
-    },
-    {
-      "id": "d847d1306b21",
-      "title": "Carpe Diem – Seizing Opportunity in the Pokemon TCG",
-      "summary": "Read the latest PokeBeach coverage on Carpe Diem – Seizing Opportunity in the Pokemon TCG.",
-      "source": "PokeBeach",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3anRHbjB4VWRZb2ZwWnd1YmJXUkx1VUZFSnBlTXM1djRLZi1jbExuWDRuZnB3UXBpX19uR1FhS1A4Y3dFRjhQdVlKZw?oc=5",
-      "publishedAt": "2026-09-30T07:00:00.000Z",
-      "category": "set-reveal"
     },
     {
       "id": "e178e84d7672",
@@ -274,6 +184,96 @@
       "url": "https://totalcards.net/blogs/pokemon/pokemon-30th-celebration-full-card-list-every-card-from-the-japanese-set-m6a-revealed",
       "publishedAt": "2026-09-09T11:27:52.000Z",
       "category": "asia"
+    },
+    {
+      "id": "2c4092c1a837",
+      "title": "Check Out Every Pokémon TCG Product Release in September 2026",
+      "summary": "Read the latest Pokemon.com coverage on Check Out Every Pokémon TCG Product Release in September 2026.",
+      "source": "Pokemon.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLXJ4Ny1mWDBzWllncHlaaVdoRnh3RmNFX0FjWGtRTkp2MlZWbjBGMVNxRHVOWlU0TnB5RU1zXzJRNFUxay1NUXNFblk2YjhvMTZlN3A2RGZjbXFobGtUdUtvMUQ2RVRmVUJKUUdZdldsV3hPVXd3djJZckxXMC1MYmdXWkZWcVJjZC1tUTlPUEtZNVZwamZXZg?oc=5",
+      "publishedAt": "2026-09-01T07:00:00.000Z",
+      "category": "uk-news"
+    },
+    {
+      "id": "95804705d0e1",
+      "title": "Mega Lucario Z ex, Sigilyph ex and New Mega Attack Rares Teased for \"Aura Seeker\" and \"MEGA x MEGA Parade\"",
+      "summary": "Pokemon has teased Mega Lucario Z ex and Sigilyph ex from November's Aura Seeker, plus a new wave of comic-style Mega Attack Rares expected in February's MEGA x MEGA Parade High…",
+      "source": "Total Cards UK",
+      "url": "https://totalcards.net/blogs/pokemon/mega-lucario-z-ex-sigilyph-ex-and-new-mega-attack-rares-teased-for-aura-seeker-and-mega-x-mega-parade",
+      "publishedAt": "2026-08-31T09:06:09.000Z",
+      "category": "uk-news"
+    },
+    {
+      "id": "06ca44e5937e",
+      "title": "Help Team Rocket’s Supporters Hack into Pokémon TCG Pocket",
+      "summary": "Read the latest Pokemon.com coverage on Help Team Rocket’s Supporters Hack into Pokémon TCG Pocket.",
+      "source": "Pokemon.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSXY3RnRGT3o0SmcySm95LXdSQ3hUbHpLdlJwRFRlTklzWWNXb2VvdGYwOWw1WjVDU2RqUnFXb2syNUkyVEtlbzJJYzRxOW5RNXdiRkNULUFOWnljby02SHpYMjhXM2g1di1iTkFsbkp6d3ZZNTNGSVVjS3F6Tl9hY2kxVHZBSjFici1GR1A0WkpWaFk?oc=5",
+      "publishedAt": "2026-08-22T07:00:00.000Z",
+      "category": "uk-news"
+    },
+    {
+      "id": "2281b9307ce0",
+      "title": "\"Delta Reign\" TCG Set Officially Revealed for November, Full Product Lineup",
+      "summary": "Pokémon TCG: Mega Evolution—Delta Reign, headlined by Mega Rayquaza ex, has been fully revealed with its complete product lineup ahead of a November 6th release. More",
+      "source": "Total Cards UK",
+      "url": "https://totalcards.net/blogs/pokemon/delta-reign-tcg-set-officially-revealed-for-november-full-product-lineup",
+      "publishedAt": "2026-08-20T14:05:24.000Z",
+      "category": "set-reveal"
+    },
+    {
+      "id": "835fa55a7b5d",
+      "title": "Legendary Birds Revealed for Pokémon's 30th Celebration Set",
+      "summary": "TPCi has revealed Articuno, Zapdos, and Moltres from the upcoming Pokémon 30th Celebration set, plus another Pikachu card, ahead of the set's worldwide release on September 16th…",
+      "source": "Total Cards UK",
+      "url": "https://totalcards.net/blogs/pokemon/legendary-birds-revealed-for-pokemons-30th-celebration-set",
+      "publishedAt": "2026-08-20T08:17:59.000Z",
+      "category": "set-reveal"
+    },
+    {
+      "id": "ec6a77db9997",
+      "title": "Pokémon TCG Pocket: Team Rocket’s Ambition Expansion Is Coming Soon",
+      "summary": "Read the latest Pokemon.com coverage on Pokémon TCG Pocket: Team Rocket’s Ambition Expansion Is Coming Soon.",
+      "source": "Pokemon.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY2VrWTVNeGxXSmkwOFRRdFpKTnAxTE5saFB2eXIyald2Y2ljREFhcl9VUDJXVlFuWEVrQWRnazJ5Q2Y3YjY2NFBWZUYzZzF5MWQ4eUdaUDNvbVlRSUNxZ2FHRjR1ejdRQ05GLUVUeXBkZkJlV1hiajVPTW10NHlUUjZYMV9kaWdIM3ctdExsTUhzQXBaaGpFWEoxM3F3Zw?oc=5",
+      "publishedAt": "2026-08-20T07:00:00.000Z",
+      "category": "set-reveal"
+    },
+    {
+      "id": "8c234d10751b",
+      "title": "The Pokémon TCG: Mega Evolution—Delta Reign Expansion Arrives November 6, 2026",
+      "summary": "Read the latest Pokemon.com coverage on The Pokémon TCG: Mega Evolution—Delta Reign Expansion Arrives November 6, 2026.",
+      "source": "Pokemon.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOE9VcTExNTkxeWNWWWdUNjR3RDRKQW82YVE2NWV5UjI3ZTlHbmNmN3REb0c3dmFLY010RGhXVENfdFg2MThtSjNCYXNvbUZZVzdtRUJEdFdNNnBrU2FXOEJta0FVREVYR3dYcXVwVFMxcExPS1lXMGlhM19jY25RQ24yWlhzUXRlV2QySnhmX0gwYi1oRW8ySDVKMW1haHdsLUM1b0NvT1pQQ3VF?oc=5",
+      "publishedAt": "2026-08-20T07:00:00.000Z",
+      "category": "set-reveal"
+    },
+    {
+      "id": "82e94f408749",
+      "title": "\"30th Celebration\" Charizard Collector's Figure & Jumbo Card Box Revealed — Pre-Orders Coming Soon",
+      "summary": "Pokémon has revealed a \"30th Celebration\" Charizard collector's box featuring a jumbo card, matching figure, and 15 booster packs, launching September 16, 2026. More",
+      "source": "Total Cards UK",
+      "url": "https://totalcards.net/blogs/pokemon/30th-celebration-charizard-collectors-figure-jumbo-card-box-revealed-pre-orders-coming-soon",
+      "publishedAt": "2026-08-18T16:09:12.000Z",
+      "category": "set-reveal"
+    },
+    {
+      "id": "cf09817064f9",
+      "title": "\"30th Celebration\" Pikachu Illustration Figure Set Revealed — Pre-Orders Coming Soon",
+      "summary": "A new Pikachu illustration-figure blind box tied to \"30th Celebration\" has been revealed, pairing sculpted figures with matching foil cards, releasing September 16, 2026. More",
+      "source": "Total Cards UK",
+      "url": "https://totalcards.net/blogs/pokemon/30th-celebration-pikachu-illustration-figure-set-revealed-pre-orders-coming-soon",
+      "publishedAt": "2026-08-18T16:07:42.000Z",
+      "category": "set-reveal"
+    },
+    {
+      "id": "86dc402fce15",
+      "title": "Pokémon TCG: 30th Celebration Ultra-Premium Collections—Day & Night",
+      "summary": "Read the latest Pokemon.com coverage on Pokémon TCG: 30th Celebration Ultra-Premium Collections—Day & Night.",
+      "source": "Pokemon.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTk5FSkdKV2REVi1DZFNmaFE4X3Jiamd0d1NTckxOeGNHRHNabnltX1h6V05iZkZXbnh2dlI5Zll0Yl96aWluY091ak5ZYlQ4alZTZUwtQVlqVTRPaGZVUnc5X2dfWC1EZzl5XzVzNmVOWmZad19DTWVKRjZFMm9pVzZWV3gxejBZQVk0RGFpak12UlJ0MVVlZFVFYkVkbEFFQkM4dVJXSi1qYk0?oc=5",
+      "publishedAt": "2026-06-30T15:26:16.000Z",
+      "category": "uk-news"
     }
   ]
 }

@@ -1,10 +1,19 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-24T06:11:23.055Z",
+    "updatedAt": "2026-12-24T13:59:47.038Z",
     "sourceName": "Drop Slate UK TCG News Feed"
   },
   "articles": [
+    {
+      "id": "f16cbf002448",
+      "title": "Best Pokémon TCG deal: Delta Reign Elite Trainer Box drops to an all-time low price",
+      "summary": "Read the latest Mashable coverage on Best Pokémon TCG deal: Delta Reign Elite Trainer Box drops to an all-time low price.",
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1R0UXRSQzdZQ2xndTJjY0ZKbVlVNk95cmwyX0tXc2RFZUZnQ2ZVemg4R2daS0d2V0ZubElscXBBaUlmVWF6RWI5ZFM4NkIxdV9BSXJlLWJMSXhueWZSRVU5ZmtlYkpoNlVacHlRenlYbjNaTDBGUGtLYnlUOHRGS1U5OUt2RWJTWGdkVQ?oc=5",
+      "publishedAt": "2026-12-24T11:33:03.000Z",
+      "category": "set-reveal"
+    },
     {
       "id": "6fd47b57c42c",
       "title": "Best Pokémon TCG Deal: Prismatic Evolutions Elite Trainer Box is well under market price",
@@ -114,30 +123,12 @@
       "category": "set-reveal"
     },
     {
-      "id": "f16cbf002448",
-      "title": "Best Pokémon TCG deal: Delta Reign Elite Trainer Box drops to an all-time low price",
-      "summary": "Read the latest Mashable coverage on Best Pokémon TCG deal: Delta Reign Elite Trainer Box drops to an all-time low price.",
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1R0UXRSQzdZQ2xndTJjY0ZKbVlVNk95cmwyX0tXc2RFZUZnQ2ZVemg4R2daS0d2V0ZubElscXBBaUlmVWF6RWI5ZFM4NkIxdV9BSXJlLWJMSXhueWZSRVU5ZmtlYkpoNlVacHlRenlYbjNaTDBGUGtLYnlUOHRGS1U5OUt2RWJTWGdkVQ?oc=5",
-      "publishedAt": "2026-12-17T12:13:18.000Z",
-      "category": "set-reveal"
-    },
-    {
       "id": "e0171a1e81a5",
       "title": "\"Legend of the Silver Ocean\" All 132 Cards Revealed from \"Pocket!\"",
       "summary": "Read the latest PokeBeach coverage on \"Legend of the Silver Ocean\" All 132 Cards Revealed from \"Pocket!\".",
       "source": "PokeBeach",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbEkxYUVTMjVudW5DQkJDNHAydHJJX3cwbUpIWEwxZGhUUXZiT2w5a1JFbjNvU0lLWDhlUlJ3RW1wUExoQ0NhdEVQSTB6alg2WTA0cm5Hbk9sRnNxYWpCWXF4OVdfV1FpVzFOalBkWlJHRVpFWE1vX2NDYXExU3ZQNm0zaDQ5WE5WMWNGYW14a09KUnFxRHE3MTNmQQ?oc=5",
-      "publishedAt": "2026-12-16T09:34:45.000Z",
-      "category": "set-reveal"
-    },
-    {
-      "id": "eff953724519",
-      "title": "\"Pokemon: Wild Card\" TCG Movie to Release in Summer 2027, New Trailer Released!",
-      "summary": "Read the latest PokeBeach coverage on \"Pokemon: Wild Card\" TCG Movie to Release in Summer 2027, New Trailer Released!.",
-      "source": "PokeBeach",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObjFIazUwOGF3LU1GaGN5dC0tR2d5VTRMVEIzM3hpdEhxUnppTml3dER4U25VWkVnZzN5dTJmTTduOGNxOHQ0Rkk4eFVZN0NYWUo5OGR6SGJTd29paGRISWNJM1NJU3JyUkNxckZFUG1QM0pnTnZlbmdlT3N3LWRaSnZ0VTZORWhvd2hoMW1YWTFPRmh3X2ppZjd1OFRTX2xLN0EwVjlMZDg2cy1Y?oc=5",
-      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
       "category": "set-reveal"
     },
     {
@@ -263,6 +254,15 @@
       "summary": "Read the latest Pokemon.com coverage on Pokémon TCG Pocket: Dual Fusion Expansion Coming Soon.",
       "source": "Pokemon.com",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWFpyNnF6YzEwUTRWNGsxT0JycDk5WHV4bkpza2NBX25ORnNybUF3M1RNRzE1UUpvRmI0OHhBdUpISm11SFFCb016RlEwWlduM2dvQWplbUlBY2F1LVl3Zl9mOXc5Qk1CQlVlZ21ZMVV0d3VFNWttcVBYWmQwOUtyNTd3dmgxWkpuWFB5Tg?oc=5",
+      "publishedAt": "2026-10-20T07:00:00.000Z",
+      "category": "set-reveal"
+    },
+    {
+      "id": "36a9f32596c9",
+      "title": "\"Flowing Fists\" Pokemon TCG Set to Release in February Starring Mega Lucario Z ex!",
+      "summary": "Read the latest PokeBeach coverage on \"Flowing Fists\" Pokemon TCG Set to Release in February Starring Mega Lucario Z ex!.",
+      "source": "PokeBeach",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObjdQQWlUbFhTWmx1WjhWUnhMVGtMbGt3TFNFNnczelAtbjZ0YlNYVFp0b1dkS3Bzck5sUFhodnNRaXFoanQxaWtPbmktUmhyRUs4NWkydkVuU1g2YzRxdTAybGo5dndlc2FEdEJxZllUSXRMdVV4eWJpaU1Mb1J1V3NIcFF2anowd00zajVURi1Fa01xU3lEU0Y2SW9hTE5OYjZuRTNSdjBvU2twbU1USTEwRQ?oc=5",
       "publishedAt": "2026-10-20T07:00:00.000Z",
       "category": "set-reveal"
     },

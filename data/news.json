@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-25T13:53:08.342Z",
+    "updatedAt": "2026-12-25T22:59:03.507Z",
     "sourceName": "Drop Slate UK TCG News Feed"
   },
   "articles": [
@@ -21,15 +21,6 @@
       "source": "Mashable",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1R0UXRSQzdZQ2xndTJjY0ZKbVlVNk95cmwyX0tXc2RFZUZnQ2ZVemg4R2daS0d2V0ZubElscXBBaUlmVWF6RWI5ZFM4NkIxdV9BSXJlLWJMSXhueWZSRVU5ZmtlYkpoNlVacHlRenlYbjNaTDBGUGtLYnlUOHRGS1U5OUt2RWJTWGdkVQ?oc=5",
       "publishedAt": "2026-12-25T00:47:52.000Z",
-      "category": "set-reveal"
-    },
-    {
-      "id": "4c2631856f50",
-      "title": "Have Yourself a Nightmare Before Christmas With This Pitch Black Booster Box Amazon Deal",
-      "summary": "Read the latest Joseph Writer Anderson coverage on Have Yourself a Nightmare Before Christmas With This Pitch Black Booster Box Amazon Deal.",
-      "source": "Joseph Writer Anderson",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMGxzaEx3cFJsb25ZQ1R3ZGF2YlhMelZld0ppNEtuMTdNWlFmTUkxQVpmVXVnQjlfNzNlVmctM0ROVHlHamptUi16VHlaUjhFazZuMkxwb2N3dVQ2dmRoMzlvMkVnQXp3MGRtNmVqdmQ5cDdQX2FUcnA1NmVCaGQ5NEFnNEpseEtKMG11US1PZjVQRktVdjVobG1ZaWIxbTVrdk1PLUl5OExITWJqT1lXUk1GVmxyeFJBaEpmMzVaX2JqX1I0dEpuakt3?oc=5",
-      "publishedAt": "2026-12-23T20:57:43.000Z",
       "category": "set-reveal"
     },
     {
@@ -265,6 +256,15 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM3dHMHpiMnQzZlFLcmxEck9nX1ZBeU11bXhYNEN4eVprNm9NT0s1c3hLUmdPRHZVdEZfRnhiQzU1OVNCT0xHMmRNTmtnMjdIbktja2Q2X0EtX05mV3pJS0NHTHk0SFpiUDFIUE40dVM2aWxBcERBeTZuSHVlOUNQOGpHODZJaHpVR1ZLMmlqcGJrcGxQWWc?oc=5",
       "publishedAt": "2026-10-01T07:00:00.000Z",
       "category": "uk-news"
+    },
+    {
+      "id": "d847d1306b21",
+      "title": "Carpe Diem – Seizing Opportunity in the Pokemon TCG",
+      "summary": "Read the latest PokeBeach coverage on Carpe Diem – Seizing Opportunity in the Pokemon TCG.",
+      "source": "PokeBeach",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3anRHbjB4VWRZb2ZwWnd1YmJXUkx1VUZFSnBlTXM1djRLZi1jbExuWDRuZnB3UXBpX19uR1FhS1A4Y3dFRjhQdVlKZw?oc=5",
+      "publishedAt": "2026-09-30T07:00:00.000Z",
+      "category": "set-reveal"
     },
     {
       "id": "e178e84d7672",

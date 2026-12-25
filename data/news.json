@@ -1,26 +1,26 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-24T22:58:47.504Z",
+    "updatedAt": "2026-12-25T06:07:43.387Z",
     "sourceName": "Drop Slate UK TCG News Feed"
   },
   "articles": [
-    {
-      "id": "f16cbf002448",
-      "title": "Best Pokémon TCG deal: Delta Reign Elite Trainer Box drops to an all-time low price",
-      "summary": "Read the latest Mashable coverage on Best Pokémon TCG deal: Delta Reign Elite Trainer Box drops to an all-time low price.",
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1R0UXRSQzdZQ2xndTJjY0ZKbVlVNk95cmwyX0tXc2RFZUZnQ2ZVemg4R2daS0d2V0ZubElscXBBaUlmVWF6RWI5ZFM4NkIxdV9BSXJlLWJMSXhueWZSRVU5ZmtlYkpoNlVacHlRenlYbjNaTDBGUGtLYnlUOHRGS1U5OUt2RWJTWGdkVQ?oc=5",
-      "publishedAt": "2026-12-24T11:33:03.000Z",
-      "category": "set-reveal"
-    },
     {
       "id": "6fd47b57c42c",
       "title": "Best Pokémon TCG Deal: Prismatic Evolutions Elite Trainer Box is well under market price",
       "summary": "Read the latest Mashable coverage on Best Pokémon TCG Deal: Prismatic Evolutions Elite Trainer Box is well under market price.",
       "source": "Mashable",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSGlUWVVnU0J4N0xsU0N6M2gxNGFLTWpBWWhTU2s3VW9YUW9zeU5ETnVrS2d4UkpvZ1o1ZGIxOEgxWVV5SDJ5Z2FXcmVjejdCSFlzYjBCWU10MHI3MGR4MGxsTDR2NmM3ODBPZmpISF8xaG5IT0tlTG1va0NfUmFXSHlmU3JyTXQ2dXc?oc=5",
-      "publishedAt": "2026-12-24T03:21:57.000Z",
+      "publishedAt": "2026-12-25T00:47:54.000Z",
+      "category": "set-reveal"
+    },
+    {
+      "id": "f16cbf002448",
+      "title": "Best Pokémon TCG deal: Delta Reign Elite Trainer Box drops to an all-time low price",
+      "summary": "Read the latest Mashable coverage on Best Pokémon TCG deal: Delta Reign Elite Trainer Box drops to an all-time low price.",
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1R0UXRSQzdZQ2xndTJjY0ZKbVlVNk95cmwyX0tXc2RFZUZnQ2ZVemg4R2daS0d2V0ZubElscXBBaUlmVWF6RWI5ZFM4NkIxdV9BSXJlLWJMSXhueWZSRVU5ZmtlYkpoNlVacHlRenlYbjNaTDBGUGtLYnlUOHRGS1U5OUt2RWJTWGdkVQ?oc=5",
+      "publishedAt": "2026-12-25T00:47:52.000Z",
       "category": "set-reveal"
     },
     {

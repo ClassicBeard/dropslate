@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-25T06:07:43.387Z",
+    "updatedAt": "2026-12-25T13:53:08.342Z",
     "sourceName": "Drop Slate UK TCG News Feed"
   },
   "articles": [
@@ -102,15 +102,6 @@
       "source": "Total Cards UK",
       "url": "https://totalcards.net/blogs/pokemon/pokemon-tcg-mega-lucario-z-ex-premium-collection-revealed",
       "publishedAt": "2026-12-18T18:05:47.000Z",
-      "category": "set-reveal"
-    },
-    {
-      "id": "172f75e756fb",
-      "title": "Pokemon TCG China’s Gem Pack 8 Is Flaaffy-Themed, And It’s Incredible",
-      "summary": "Read the latest TheGamer coverage on Pokemon TCG China’s Gem Pack 8 Is Flaaffy-Themed, And It’s Incredible.",
-      "source": "TheGamer",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FMTQ0RnI1cmVUOF9zT1plb2puSHBrelNjYmcycktsUlcxcEV3dVRLY1BGc0JHNXNlZG85NFphMnJvbkpESEtxNjQtX1BZQzNnMER5MWFDMjhIRE5HOF9VWVpNeG1WcXNiQnVwcUxzbw?oc=5",
-      "publishedAt": "2026-12-18T11:36:19.000Z",
       "category": "set-reveal"
     },
     {
@@ -254,6 +245,15 @@
       "summary": "Read the latest Pokemon.com coverage on Pokémon TCG Pocket: Dual Fusion Expansion Coming Soon.",
       "source": "Pokemon.com",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWFpyNnF6YzEwUTRWNGsxT0JycDk5WHV4bkpza2NBX25ORnNybUF3M1RNRzE1UUpvRmI0OHhBdUpISm11SFFCb016RlEwWlduM2dvQWplbUlBY2F1LVl3Zl9mOXc5Qk1CQlVlZ21ZMVV0d3VFNWttcVBYWmQwOUtyNTd3dmgxWkpuWFB5Tg?oc=5",
+      "publishedAt": "2026-10-20T07:00:00.000Z",
+      "category": "set-reveal"
+    },
+    {
+      "id": "36a9f32596c9",
+      "title": "\"Flowing Fists\" Pokemon TCG Set to Release in February Starring Mega Lucario Z ex!",
+      "summary": "Read the latest PokeBeach coverage on \"Flowing Fists\" Pokemon TCG Set to Release in February Starring Mega Lucario Z ex!.",
+      "source": "PokeBeach",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObjdQQWlUbFhTWmx1WjhWUnhMVGtMbGt3TFNFNnczelAtbjZ0YlNYVFp0b1dkS3Bzck5sUFhodnNRaXFoanQxaWtPbmktUmhyRUs4NWkydkVuU1g2YzRxdTAybGo5dndlc2FEdEJxZllUSXRMdVV4eWJpaU1Mb1J1V3NIcFF2anowd00zajVURi1Fa01xU3lEU0Y2SW9hTE5OYjZuRTNSdjBvU2twbU1USTEwRQ?oc=5",
       "publishedAt": "2026-10-20T07:00:00.000Z",
       "category": "set-reveal"
     },

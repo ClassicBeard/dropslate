@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-25T22:59:03.507Z",
+    "updatedAt": "2026-12-26T05:58:00.943Z",
     "sourceName": "Drop Slate UK TCG News Feed"
   },
   "articles": [
@@ -93,6 +93,15 @@
       "source": "Total Cards UK",
       "url": "https://totalcards.net/blogs/pokemon/pokemon-tcg-mega-lucario-z-ex-premium-collection-revealed",
       "publishedAt": "2026-12-18T18:05:47.000Z",
+      "category": "set-reveal"
+    },
+    {
+      "id": "172f75e756fb",
+      "title": "Pokemon TCG China’s Gem Pack 8 Is Flaaffy-Themed, And It’s Incredible",
+      "summary": "Read the latest TheGamer coverage on Pokemon TCG China’s Gem Pack 8 Is Flaaffy-Themed, And It’s Incredible.",
+      "source": "TheGamer",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FMTQ0RnI1cmVUOF9zT1plb2puSHBrelNjYmcycktsUlcxcEV3dVRLY1BGc0JHNXNlZG85NFphMnJvbkpESEtxNjQtX1BZQzNnMER5MWFDMjhIRE5HOF9VWVpNeG1WcXNiQnVwcUxzbw?oc=5",
+      "publishedAt": "2026-12-18T11:36:19.000Z",
       "category": "set-reveal"
     },
     {
@@ -265,15 +274,6 @@
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3anRHbjB4VWRZb2ZwWnd1YmJXUkx1VUZFSnBlTXM1djRLZi1jbExuWDRuZnB3UXBpX19uR1FhS1A4Y3dFRjhQdVlKZw?oc=5",
       "publishedAt": "2026-09-30T07:00:00.000Z",
       "category": "set-reveal"
-    },
-    {
-      "id": "e178e84d7672",
-      "title": "McDonald's x Pokémon TCG collab: Release date speculation and what to expect",
-      "summary": "Read the latest Radio Times coverage on McDonald's x Pokémon TCG collab: Release date speculation and what to expect.",
-      "source": "Radio Times",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOE45ZGxSSHlyVFpjcHR4QUZudkdMM1Q0OHFHX3VLOFV1YmVoUjVydk5zdHpIbEFjNnhzX1ZPRTJFWVNyRWYyREl3cE1fdHFXSUZpcm10WGZ4LTYwZ1htR0pZdWU4Y19nVURzRGphQTZmR0lOa0NkcC1jX2pjc3UxVmVwWm9uU3oyRmpDdEdB?oc=5",
-      "publishedAt": "2026-09-29T07:00:00.000Z",
-      "category": "uk-news"
     }
   ]
 }

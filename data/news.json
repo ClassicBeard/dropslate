@@ -1,26 +1,35 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-26T13:11:54.227Z",
+    "updatedAt": "2026-12-26T21:53:51.172Z",
     "sourceName": "Drop Slate UK TCG News Feed"
   },
   "articles": [
+    {
+      "id": "172040a09be3",
+      "title": "Pokémon TCG Flowing Fists Elite Trainer Box Opens Prerelease Season in January",
+      "summary": "Read the latest stupidDOPE coverage on Pokémon TCG Flowing Fists Elite Trainer Box Opens Prerelease Season in January.",
+      "source": "stupidDOPE",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZUhDWlE1TGFFbE41bXRWbGsxSDJ0ZkpOcmRVUXlXYjRDMHYtTDhRS3I4S0RXSDRGeWNLajJfUnQ0TVRGY2x5NmhGLWtjc1JPS210eUtlZFlvUkhQaVJFWDZueDQxcTRKR3ZtWGhhSF9uZUZadmFRUi01bVRVRmdfSA?oc=5",
+      "publishedAt": "2026-12-26T18:15:35.000Z",
+      "category": "set-reveal"
+    },
     {
       "id": "6fd47b57c42c",
       "title": "Best Pokémon TCG Deal: Prismatic Evolutions Elite Trainer Box is well under market price",
       "summary": "Read the latest Mashable coverage on Best Pokémon TCG Deal: Prismatic Evolutions Elite Trainer Box is well under market price.",
       "source": "Mashable",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSGlUWVVnU0J4N0xsU0N6M2gxNGFLTWpBWWhTU2s3VW9YUW9zeU5ETnVrS2d4UkpvZ1o1ZGIxOEgxWVV5SDJ5Z2FXcmVjejdCSFlzYjBCWU10MHI3MGR4MGxsTDR2NmM3ODBPZmpISF8xaG5IT0tlTG1va0NfUmFXSHlmU3JyTXQ2dXc?oc=5",
-      "publishedAt": "2026-12-25T00:47:54.000Z",
+      "publishedAt": "2026-12-26T16:17:06.000Z",
       "category": "set-reveal"
     },
     {
-      "id": "f16cbf002448",
-      "title": "Best Pokémon TCG deal: Delta Reign Elite Trainer Box drops to an all-time low price",
-      "summary": "Read the latest Mashable coverage on Best Pokémon TCG deal: Delta Reign Elite Trainer Box drops to an all-time low price.",
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1R0UXRSQzdZQ2xndTJjY0ZKbVlVNk95cmwyX0tXc2RFZUZnQ2ZVemg4R2daS0d2V0ZubElscXBBaUlmVWF6RWI5ZFM4NkIxdV9BSXJlLWJMSXhueWZSRVU5ZmtlYkpoNlVacHlRenlYbjNaTDBGUGtLYnlUOHRGS1U5OUt2RWJTWGdkVQ?oc=5",
-      "publishedAt": "2026-12-25T00:47:52.000Z",
+      "id": "62777bf4cc30",
+      "title": "The Best After-Christmas Pokémon TCG Deals on Amazon to Gift Yourself",
+      "summary": "Read the latest Joseph Writer Anderson coverage on The Best After-Christmas Pokémon TCG Deals on Amazon to Gift Yourself.",
+      "source": "Joseph Writer Anderson",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRllxMjlkeTI2cno1ZFNjTGtmUDFSRGdmUXNIdk0xSGVCaThQcGZxbUZEWEE4ZlpNMXJnV0hSWXQ1cWFVMmlmb3RadmJMaDlNZXhiNlAxXzExV3FtT2RKT2Q1dW8wSjh3SVhlcXFjT0l1WkhYYVFFVFdKNWpoTUtiSjF3dU1lYkxhUk10amw3WWxkcWJaS01mT09SZnIteHNaUVozdklR?oc=5",
+      "publishedAt": "2026-12-26T15:08:22.000Z",
       "category": "set-reveal"
     },
     {
@@ -265,15 +274,6 @@
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3anRHbjB4VWRZb2ZwWnd1YmJXUkx1VUZFSnBlTXM1djRLZi1jbExuWDRuZnB3UXBpX19uR1FhS1A4Y3dFRjhQdVlKZw?oc=5",
       "publishedAt": "2026-09-30T07:00:00.000Z",
       "category": "set-reveal"
-    },
-    {
-      "id": "e178e84d7672",
-      "title": "McDonald's x Pokémon TCG collab: Release date speculation and what to expect",
-      "summary": "Read the latest Radio Times coverage on McDonald's x Pokémon TCG collab: Release date speculation and what to expect.",
-      "source": "Radio Times",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOE45ZGxSSHlyVFpjcHR4QUZudkdMM1Q0OHFHX3VLOFV1YmVoUjVydk5zdHpIbEFjNnhzX1ZPRTJFWVNyRWYyREl3cE1fdHFXSUZpcm10WGZ4LTYwZ1htR0pZdWU4Y19nVURzRGphQTZmR0lOa0NkcC1jX2pjc3UxVmVwWm9uU3oyRmpDdEdB?oc=5",
-      "publishedAt": "2026-09-29T07:00:00.000Z",
-      "category": "uk-news"
     }
   ]
 }

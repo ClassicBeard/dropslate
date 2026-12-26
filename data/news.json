@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-26T05:58:00.943Z",
+    "updatedAt": "2026-12-26T13:11:54.227Z",
     "sourceName": "Drop Slate UK TCG News Feed"
   },
   "articles": [
@@ -66,15 +66,6 @@
       "source": "Total Cards UK",
       "url": "https://totalcards.net/blogs/pokemon/pokemon-tcg-gem-pack-vol-8-revealed-new-flaaffy-illustration-rare",
       "publishedAt": "2026-12-19T11:13:44.000Z",
-      "category": "set-reveal"
-    },
-    {
-      "id": "1024667769c1",
-      "title": "“Gem Pack Vol 8” to Release in China Featuring Exclusive Flaaffy!",
-      "summary": "Read the latest PokeBeach coverage on “Gem Pack Vol 8” to Release in China Featuring Exclusive Flaaffy!.",
-      "source": "PokeBeach",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMXVYRGNNS1RyYXh3dU9XdUpHNy1UT1daNVRETnRJZUNuMVVMQzl5ZEFqWW5yWWZxekZmbjRsSHF1Y3RlSC0zb3JmZHZOSjBNSmhWZVkwZDVYZGZBOUNkb1JfZ2FKNWVBbGVrdDV1RDNkZHBUaWR3MG03N3FqYzYwczRZN3ozazNmZGk0bzFZRmFJdnl1NVFtOEVWXzk?oc=5",
-      "publishedAt": "2026-12-18T19:27:45.000Z",
       "category": "set-reveal"
     },
     {
@@ -274,6 +265,15 @@
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3anRHbjB4VWRZb2ZwWnd1YmJXUkx1VUZFSnBlTXM1djRLZi1jbExuWDRuZnB3UXBpX19uR1FhS1A4Y3dFRjhQdVlKZw?oc=5",
       "publishedAt": "2026-09-30T07:00:00.000Z",
       "category": "set-reveal"
+    },
+    {
+      "id": "e178e84d7672",
+      "title": "McDonald's x Pokémon TCG collab: Release date speculation and what to expect",
+      "summary": "Read the latest Radio Times coverage on McDonald's x Pokémon TCG collab: Release date speculation and what to expect.",
+      "source": "Radio Times",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOE45ZGxSSHlyVFpjcHR4QUZudkdMM1Q0OHFHX3VLOFV1YmVoUjVydk5zdHpIbEFjNnhzX1ZPRTJFWVNyRWYyREl3cE1fdHFXSUZpcm10WGZ4LTYwZ1htR0pZdWU4Y19nVURzRGphQTZmR0lOa0NkcC1jX2pjc3UxVmVwWm9uU3oyRmpDdEdB?oc=5",
+      "publishedAt": "2026-09-29T07:00:00.000Z",
+      "category": "uk-news"
     }
   ]
 }

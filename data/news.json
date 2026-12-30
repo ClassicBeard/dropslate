@@ -1,10 +1,28 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T20:00:09.727Z",
+    "updatedAt": "2026-12-30T06:35:44.752Z",
     "sourceName": "Drop Slate UK TCG News Feed"
   },
   "articles": [
+    {
+      "id": "5858094e8245",
+      "title": "Special English TCG Set to Release in April, Ending the Mega Evolution Series!",
+      "summary": "Read the latest PokeBeach coverage on Special English TCG Set to Release in April, Ending the Mega Evolution Series!.",
+      "source": "PokeBeach",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVEFCTmgtMFRpb240ZzNFTWN6MzhPMUlGNVJsWFk2ZVU5bXRZZmo2ZlpSS1YwZ2JQQkR6YnZCRVptWk5SMFUtazR5VVpacFc0N2t1RVE1ZHB0RE5JeHE1ZmZOTEpDNm1TNkNVWVJLRWpfNkZMbXF0amxSSmVpNzBLUnRRR2QxYnI4Yjhrbk1KZzBJX3RiX2VORTdQTlJLSUJDc284TWJSaWMyQkV1cnpn?oc=5",
+      "publishedAt": "2026-12-29T21:21:26.000Z",
+      "category": "set-reveal"
+    },
+    {
+      "id": "3c073648c69b",
+      "title": "“Pokemon TCG Valentine’s Box” Cards to Feature New Heart Holofoils, Full Product Details!",
+      "summary": "Read the latest PokeBeach coverage on “Pokemon TCG Valentine’s Box” Cards to Feature New Heart Holofoils, Full Product Details!.",
+      "source": "PokeBeach",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZk1SSUpjVW9aa2dvaUQ3ak5rV28zNlNEUU9Pc3gxVFZPUEpqdVJaMjdxZF9ZV0hXVDdENGdiM3Bpb1djSWhJa1hCbkw4d0xLcWhBaGh4T0s0TklGQlZjdDRrdUp0Z0tTNG9yX19scFMzV2JKRW9ibkU3dnVaWHdfOTdlNE9sS1Z4VlI1QVNETUJnTTlIRnpMTVJkYnNMRl8tZ2N3ZzIzNmpyNGFfQldWcEJ2Y3dxdmd0c3c?oc=5",
+      "publishedAt": "2026-12-29T21:21:26.000Z",
+      "category": "set-reveal"
+    },
     {
       "id": "61919b5e56ba",
       "title": "Complete Pokémon Flowing Fists Set List Revealed",
@@ -15,21 +33,21 @@
       "category": "set-reveal"
     },
     {
+      "id": "62777bf4cc30",
+      "title": "The Best After-Christmas Pokémon TCG Deals on Amazon to Gift Yourself",
+      "summary": "Read the latest Joseph Writer Anderson coverage on The Best After-Christmas Pokémon TCG Deals on Amazon to Gift Yourself.",
+      "source": "Joseph Writer Anderson",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRllxMjlkeTI2cno1ZFNjTGtmUDFSRGdmUXNIdk0xSGVCaThQcGZxbUZEWEE4ZlpNMXJnV0hSWXQ1cWFVMmlmb3RadmJMaDlNZXhiNlAxXzExV3FtT2RKT2Q1dW8wSjh3SVhlcXFjT0l1WkhYYVFFVFdKNWpoTUtiSjF3dU1lYkxhUk10amw3WWxkcWJaS01mT09SZnIteHNaUVozdklR?oc=5",
+      "publishedAt": "2026-12-26T15:08:22.000Z",
+      "category": "set-reveal"
+    },
+    {
       "id": "237562c79515",
       "title": "Last-Minute Pokémon TCG Gifts on Amazon Delivering by Christmas",
       "summary": "Read the latest Joseph Writer Anderson coverage on Last-Minute Pokémon TCG Gifts on Amazon Delivering by Christmas.",
       "source": "Joseph Writer Anderson",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORzlzdEFwcHBjS28xUWJGMWZuSVA3S0tibVZqQUk1UTlxUGJzUVg4eHdhd1kwckN5cU9ZM1pvdk9pVFpCTG43SFJncjVlcElnSzZUZWxycDRIU2t1eHhIU2hEYlR3SVpZem95MWs1aEY4M00wUnh1RjF0eEJ4MkdDNlU5QlVSZk9fMXlQeWRFcHhQNEhyVDBUN0hITjlxSHMwLUIyd2I0RQ?oc=5",
       "publishedAt": "2026-12-23T19:46:32.000Z",
-      "category": "set-reveal"
-    },
-    {
-      "id": "db500000be3c",
-      "title": "It's The End Of An Era For Pokémon TCG In February 2027",
-      "summary": "Read the latest ScreenRant coverage on It's The End Of An Era For Pokémon TCG In February 2027.",
-      "source": "ScreenRant",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EV3JWNG92SHNBMU9JT2g1endOQUVLa3gtdThzd0VYa1hBOUUwcEdzWmgzTElnVFM2S3N5Rms2MzRaNTNQWDdncDdvQ1VIM3M3VFp2U3FBZTEzakZLUE5FWERERDVmUE5Ob2g1ZF9vajE?oc=5",
-      "publishedAt": "2026-12-23T14:02:08.000Z",
       "category": "set-reveal"
     },
     {
@@ -256,24 +274,6 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOE45ZGxSSHlyVFpjcHR4QUZudkdMM1Q0OHFHX3VLOFV1YmVoUjVydk5zdHpIbEFjNnhzX1ZPRTJFWVNyRWYyREl3cE1fdHFXSUZpcm10WGZ4LTYwZ1htR0pZdWU4Y19nVURzRGphQTZmR0lOa0NkcC1jX2pjc3UxVmVwWm9uU3oyRmpDdEdB?oc=5",
       "publishedAt": "2026-09-29T07:00:00.000Z",
       "category": "uk-news"
-    },
-    {
-      "id": "2ceafe49bf2d",
-      "title": "Pokémon TCG Pocket: Deluxe Pack: Mega Coming Soon",
-      "summary": "Read the latest Pokemon.com coverage on Pokémon TCG Pocket: Deluxe Pack: Mega Coming Soon.",
-      "source": "Pokemon.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT0hPNGUwV3ZEbFcyTDZpS1lmOGozU0VYREh3eF9ZTEV5TlgxR240QW5qaUptNUtxbTRpXy1QeHk4SkY1Zng5U3gydEZKbjFIT2dtQ01mTjB6b2F4SEpVMnJsZWtTY19xcDRsVFhsMXEyY1FoaUx6TmlLcFQtQ0dJbXE5dmI3Zw?oc=5",
-      "publishedAt": "2026-09-24T07:00:00.000Z",
-      "category": "uk-news"
-    },
-    {
-      "id": "8489adfa9c24",
-      "title": "Pokémon 30th Celebration Full Card List - Every Card From the Japanese Set (M6a) Revealed",
-      "summary": "The full Japanese card list for Pokémon 30th Celebration (M6a) has been revealed — all 30 Pikachu, the 30-card Classic Collection, the debut Futuristic Rare rarity by YOSHIROTTE…",
-      "source": "Total Cards UK",
-      "url": "https://totalcards.net/blogs/pokemon/pokemon-30th-celebration-full-card-list-every-card-from-the-japanese-set-m6a-revealed",
-      "publishedAt": "2026-09-09T11:27:52.000Z",
-      "category": "asia"
     }
   ]
 }

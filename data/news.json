@@ -1,25 +1,25 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-31T06:29:20.024Z",
+    "updatedAt": "2026-12-31T19:53:39.173Z",
     "sourceName": "Drop Slate UK TCG News Feed"
   },
   "articles": [
-    {
-      "id": "5858094e8245",
-      "title": "Special English TCG Set to Release in April, Ending the Mega Evolution Series!",
-      "summary": "Read the latest PokeBeach coverage on Special English TCG Set to Release in April, Ending the Mega Evolution Series!.",
-      "source": "PokeBeach",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVEFCTmgtMFRpb240ZzNFTWN6MzhPMUlGNVJsWFk2ZVU5bXRZZmo2ZlpSS1YwZ2JQQkR6YnZCRVptWk5SMFUtazR5VVpacFc0N2t1RVE1ZHB0RE5JeHE1ZmZOTEpDNm1TNkNVWVJLRWpfNkZMbXF0amxSSmVpNzBLUnRRR2QxYnI4Yjhrbk1KZzBJX3RiX2VORTdQTlJLSUJDc284TWJSaWMyQkV1cnpn?oc=5",
-      "publishedAt": "2026-12-29T21:21:26.000Z",
-      "category": "set-reveal"
-    },
     {
       "id": "3c073648c69b",
       "title": "“Pokemon TCG Valentine’s Box” Cards to Feature New Heart Holofoils, Full Product Details!",
       "summary": "Read the latest PokeBeach coverage on “Pokemon TCG Valentine’s Box” Cards to Feature New Heart Holofoils, Full Product Details!.",
       "source": "PokeBeach",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZk1SSUpjVW9aa2dvaUQ3ak5rV28zNlNEUU9Pc3gxVFZPUEpqdVJaMjdxZF9ZV0hXVDdENGdiM3Bpb1djSWhJa1hCbkw4d0xLcWhBaGh4T0s0TklGQlZjdDRrdUp0Z0tTNG9yX19scFMzV2JKRW9ibkU3dnVaWHdfOTdlNE9sS1Z4VlI1QVNETUJnTTlIRnpMTVJkYnNMRl8tZ2N3ZzIzNmpyNGFfQldWcEJ2Y3dxdmd0c3c?oc=5",
+      "publishedAt": "2026-12-29T21:22:13.000Z",
+      "category": "set-reveal"
+    },
+    {
+      "id": "5858094e8245",
+      "title": "Special English TCG Set to Release in April, Ending the Mega Evolution Series!",
+      "summary": "Read the latest PokeBeach coverage on Special English TCG Set to Release in April, Ending the Mega Evolution Series!.",
+      "source": "PokeBeach",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVEFCTmgtMFRpb240ZzNFTWN6MzhPMUlGNVJsWFk2ZVU5bXRZZmo2ZlpSS1YwZ2JQQkR6YnZCRVptWk5SMFUtazR5VVpacFc0N2t1RVE1ZHB0RE5JeHE1ZmZOTEpDNm1TNkNVWVJLRWpfNkZMbXF0amxSSmVpNzBLUnRRR2QxYnI4Yjhrbk1KZzBJX3RiX2VORTdQTlJLSUJDc284TWJSaWMyQkV1cnpn?oc=5",
       "publishedAt": "2026-12-29T21:21:26.000Z",
       "category": "set-reveal"
     },

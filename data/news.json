@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30T19:36:48.171Z",
+    "updatedAt": "2026-12-31T06:29:20.024Z",
     "sourceName": "Drop Slate UK TCG News Feed"
   },
   "articles": [
@@ -30,15 +30,6 @@
       "source": "Joseph Writer Anderson",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUy1EX0xaZ3R0Y1ZMQm9Uc2x3X3lmUVlZRjlyUjlZbTA1U0E0VnJhdlVRelNxUm9yOGFSRlQ5YjVvRHo4YkQwSXU0aTVqT2s4SjZzSWVXZjhMT0gxTFpOWElmaHBmRGxOWVRTVDFLQ3BTS01GMFYwdV96MlljWUNlQUdKTEJneUJpeFBXQlNfSWJxcjd1TDZHNDhKUlZKalZPWTZWRlVsUHU?oc=5",
       "publishedAt": "2026-12-28T08:00:00.000Z",
-      "category": "set-reveal"
-    },
-    {
-      "id": "62777bf4cc30",
-      "title": "The Best After-Christmas Pokémon TCG Deals on Amazon to Gift Yourself",
-      "summary": "Read the latest Joseph Writer Anderson coverage on The Best After-Christmas Pokémon TCG Deals on Amazon to Gift Yourself.",
-      "source": "Joseph Writer Anderson",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRllxMjlkeTI2cno1ZFNjTGtmUDFSRGdmUXNIdk0xSGVCaThQcGZxbUZEWEE4ZlpNMXJnV0hSWXQ1cWFVMmlmb3RadmJMaDlNZXhiNlAxXzExV3FtT2RKT2Q1dW8wSjh3SVhlcXFjT0l1WkhYYVFFVFdKNWpoTUtiSjF3dU1lYkxhUk10amw3WWxkcWJaS01mT09SZnIteHNaUVozdklR?oc=5",
-      "publishedAt": "2026-12-26T15:08:22.000Z",
       "category": "set-reveal"
     },
     {
@@ -92,16 +83,7 @@
       "summary": "Read the latest Mashable coverage on Best Pokémon TCG deal: Delta Reign Elite Trainer Box drops to an all-time low price.",
       "source": "Mashable",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1R0UXRSQzdZQ2xndTJjY0ZKbVlVNk95cmwyX0tXc2RFZUZnQ2ZVemg4R2daS0d2V0ZubElscXBBaUlmVWF6RWI5ZFM4NkIxdV9BSXJlLWJMSXhueWZSRVU5ZmtlYkpoNlVacHlRenlYbjNaTDBGUGtLYnlUOHRGS1U5OUt2RWJTWGdkVQ?oc=5",
-      "publishedAt": "2026-12-17T12:30:59.000Z",
-      "category": "set-reveal"
-    },
-    {
-      "id": "6fd47b57c42c",
-      "title": "Best Pokémon TCG Deal: Prismatic Evolutions Elite Trainer Box is well under market price",
-      "summary": "Read the latest Mashable coverage on Best Pokémon TCG Deal: Prismatic Evolutions Elite Trainer Box is well under market price.",
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSGlUWVVnU0J4N0xsU0N6M2gxNGFLTWpBWWhTU2s3VW9YUW9zeU5ETnVrS2d4UkpvZ1o1ZGIxOEgxWVV5SDJ5Z2FXcmVjejdCSFlzYjBCWU10MHI3MGR4MGxsTDR2NmM3ODBPZmpISF8xaG5IT0tlTG1va0NfUmFXSHlmU3JyTXQ2dXc?oc=5",
-      "publishedAt": "2026-12-14T12:26:27.000Z",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
       "category": "set-reveal"
     },
     {
@@ -249,6 +231,15 @@
       "category": "set-reveal"
     },
     {
+      "id": "fa6244249420",
+      "title": "\"Dual Fusion\" Set Revealed for \"Pocket\" Featuring Dual-Type Pokemon!",
+      "summary": "Read the latest PokeBeach coverage on \"Dual Fusion\" Set Revealed for \"Pocket\" Featuring Dual-Type Pokemon!.",
+      "source": "PokeBeach",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ084YThzTEVxc1p0TnAwc0U1Wktwc0hram94VC0wbk9FbERka3hWcTlpaWJmVkVzYXFuQVhCSTJUYUJrY2t0YzJFUXd1UTZJYlV2emg4M1k2YThqaEtXN1ZpXzBHdG1sWGF5aWYtVXZ1WVFXYm9xeUE0VzVPNHZlelFOc01scFk2dFpYUGFza1h6c0M4MEtxVUJYWWlGZw?oc=5",
+      "publishedAt": "2026-10-20T07:00:00.000Z",
+      "category": "set-reveal"
+    },
+    {
       "id": "677922666787",
       "title": "Check Out Every Pokémon TCG Product Release in October 2026",
       "summary": "Read the latest Pokemon.com coverage on Check Out Every Pokémon TCG Product Release in October 2026.",
@@ -273,6 +264,15 @@
       "source": "Radio Times",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOE45ZGxSSHlyVFpjcHR4QUZudkdMM1Q0OHFHX3VLOFV1YmVoUjVydk5zdHpIbEFjNnhzX1ZPRTJFWVNyRWYyREl3cE1fdHFXSUZpcm10WGZ4LTYwZ1htR0pZdWU4Y19nVURzRGphQTZmR0lOa0NkcC1jX2pjc3UxVmVwWm9uU3oyRmpDdEdB?oc=5",
       "publishedAt": "2026-09-29T07:00:00.000Z",
+      "category": "uk-news"
+    },
+    {
+      "id": "2ceafe49bf2d",
+      "title": "Pokémon TCG Pocket: Deluxe Pack: Mega Coming Soon",
+      "summary": "Read the latest Pokemon.com coverage on Pokémon TCG Pocket: Deluxe Pack: Mega Coming Soon.",
+      "source": "Pokemon.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT0hPNGUwV3ZEbFcyTDZpS1lmOGozU0VYREh3eF9ZTEV5TlgxR240QW5qaUptNUtxbTRpXy1QeHk4SkY1Zng5U3gydEZKbjFIT2dtQ01mTjB6b2F4SEpVMnJsZWtTY19xcDRsVFhsMXEyY1FoaUx6TmlLcFQtQ0dJbXE5dmI3Zw?oc=5",
+      "publishedAt": "2026-09-24T07:00:00.000Z",
       "category": "uk-news"
     }
   ]

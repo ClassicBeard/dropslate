@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T19:54:44.363Z",
+    "updatedAt": "2027-01-02T06:27:56.226Z",
     "sourceName": "Drop Slate UK TCG News Feed"
   },
   "articles": [
@@ -30,15 +30,6 @@
       "source": "Joseph Writer Anderson",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUy1EX0xaZ3R0Y1ZMQm9Uc2x3X3lmUVlZRjlyUjlZbTA1U0E0VnJhdlVRelNxUm9yOGFSRlQ5YjVvRHo4YkQwSXU0aTVqT2s4SjZzSWVXZjhMT0gxTFpOWElmaHBmRGxOWVRTVDFLQ3BTS01GMFYwdV96MlljWUNlQUdKTEJneUJpeFBXQlNfSWJxcjd1TDZHNDhKUlZKalZPWTZWRlVsUHU?oc=5",
       "publishedAt": "2026-12-28T08:00:00.000Z",
-      "category": "set-reveal"
-    },
-    {
-      "id": "237562c79515",
-      "title": "Last-Minute Pokémon TCG Gifts on Amazon Delivering by Christmas",
-      "summary": "Read the latest Joseph Writer Anderson coverage on Last-Minute Pokémon TCG Gifts on Amazon Delivering by Christmas.",
-      "source": "Joseph Writer Anderson",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORzlzdEFwcHBjS28xUWJGMWZuSVA3S0tibVZqQUk1UTlxUGJzUVg4eHdhd1kwckN5cU9ZM1pvdk9pVFpCTG43SFJncjVlcElnSzZUZWxycDRIU2t1eHhIU2hEYlR3SVpZem95MWs1aEY4M00wUnh1RjF0eEJ4MkdDNlU5QlVSZk9fMXlQeWRFcHhQNEhyVDBUN0hITjlxSHMwLUIyd2I0RQ?oc=5",
-      "publishedAt": "2026-12-23T19:46:32.000Z",
       "category": "set-reveal"
     },
     {
@@ -148,6 +139,15 @@
       "url": "https://totalcards.net/blogs/pokemon/pokemon-tcg-flowing-fists-revealed-uk-release-date-cards-and-products",
       "publishedAt": "2026-11-19T15:19:26.000Z",
       "category": "uk-news"
+    },
+    {
+      "id": "56889d495f9f",
+      "title": "\"Flowing Fists\" TCG Set Officially Revealed for February, Full Product Lineup Revealed!",
+      "summary": "Read the latest PokeBeach coverage on \"Flowing Fists\" TCG Set Officially Revealed for February, Full Product Lineup Revealed!.",
+      "source": "PokeBeach",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZW5BTUhJcTM0blR5ZThSbFJ6aFB6XzNkdkU1QjV5TndHbklLRERkNE5od09fS2NjalZrZ1k1QnlndmNfaDFaMEt1S0d3eFVNTWRhU2RBdV9sLVhSMnNtLXdKRGgyWXd4VkpFLThQWmtFWURCb2hYTnVMS1RxVkx4T0hFYVRJeDhyVnZCTzIyZUxFR1NJeXA0WTdoYTBPUVpCZFlFLVJsQzBJeFNXakh4RkhzS3BwVDVU?oc=5",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "category": "set-reveal"
     },
     {
       "id": "9063bceab4e3",
